@@ -2807,5 +2807,18 @@
       "tiktok": "2026-12-15T14:00:00+00:00"
     },
     "decided": "2026-11-28T02:18:27+03:00"
+  },
+  {
+    "tag": "short-20261128-144843",
+    "title": "Agatha Christie Pera Palas: 411'deki Anahtar Neyi Açıyordu? (2. Bölüm)",
+    "topic": "Agatha Christie kayboluşu ve Pera Palas'ın 411 numaralı odasındaki gizemli anahtar (2. Bölüm)",
+    "category": "tarih",
+    "template": "kolaj",
+    "structure": "hikaye",
+    "created": "2026-11-28T14:48:43",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 610,
+    "aciklama_message_id": 611,
+    "platforms": {}
   }
 ]
