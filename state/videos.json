@@ -2820,5 +2820,18 @@
     "telegram_message_id": 610,
     "aciklama_message_id": 611,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261128-221047",
+    "title": "EURO 2008 Türkiye: Üç Maç Üst Üste Son Dakika Mucizesi",
+    "topic": "EURO 2008'de Türkiye'nin üç maçı üst üste son dakikalarda çevirmesi: İsviçre'ye Arda'nın 90+2'deki golü, Çekya karşısında 0-2'den Nihat'ın 87 ve 89'daki golleriyle 3-2 ve Volkan'ın kırmızı kartından sonra kaleye Tuncay'ın geçmesi, Hırvatistan'a 119'da yenilen golden sonra Semih'in 120+2'deki golü ve penaltılarla yarı final",
+    "category": "spor",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-11-28T22:10:47",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 612,
+    "aciklama_message_id": 613,
+    "platforms": {}
   }
 ]
