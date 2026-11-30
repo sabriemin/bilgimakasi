@@ -2908,5 +2908,18 @@
       "tiktok": "2026-12-17T14:00:00+00:00"
     },
     "decided": "2026-11-30T01:11:00+03:00"
+  },
+  {
+    "tag": "short-20261130-174121",
+    "title": "AEK ne demek? Galatasaray'ın rakibinin adında İstanbul saklı",
+    "topic": "AEK'nın adının 'Konstantinopolis Atletik Birliği' anlamına gelmesi: kulübün 1924'te Atina'da İstanbul'dan göçen Rumlarca kurulması, armadaki Bizans çift başlı kartalı, stadın adının Ayasofya (Agia Sophia) olması ve stadın bulunduğu Nea Filadelfeia semtinin adını Alaşehir'in eski adı Filadelfiya'dan alması (gündem: 8 Aralık AEK–Galatasaray, Şampiyonlar Ligi)",
+    "category": "dil ve kültür",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-11-30T17:41:21",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 623,
+    "aciklama_message_id": 624,
+    "platforms": {}
   }
 ]
