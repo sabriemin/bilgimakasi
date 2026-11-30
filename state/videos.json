@@ -2223,17 +2223,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-11-10T14:04:51",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 452,
     "aciklama_message_id": 453,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "GAEP0ZBg-lw",
+        "url": "https://youtube.com/shorts/GAEP0ZBg-lw",
+        "at": "2026-11-30T17:02:03+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18122493950082733",
+        "url": "https://www.instagram.com/reel/DgXkfvPhF_F/",
+        "at": "2026-11-30T17:02:03+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7713964267405543444",
+        "draft": true,
+        "caption": "Göztepe Avrupa yarı finali: Fenerbahçe ve Galatasaray'dan önce!\n\nGöztepe Avrupa yarı finali 1969'da geldi; Fenerbahçe ve Galatasaray'dan önce. Sence bu başarı neden bu kadar az biliniyor?\n\n📷 Estin Giç Giç (CC BY-SA 4.0)\n\n#göztepeavrupayarıfinali #göztepe #gürselaksel #türkiyebelçika #bilgimakasi",
+        "at": "2026-11-30T17:02:03+03:00"
+      }
+    },
     "publish_at": "2026-11-30T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-11-30T14:00:00+00:00",
       "instagram": "2026-11-30T14:00:00+00:00",
       "tiktok": "2026-11-30T14:00:00+00:00"
     },
-    "decided": "2026-11-10T17:55:13+03:00"
+    "decided": "2026-11-10T17:55:13+03:00",
+    "published": "2026-11-30T17:02:03+03:00"
   },
   {
     "tag": "short-20261110-211659",
