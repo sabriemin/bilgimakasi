@@ -2305,17 +2305,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-11-11T13:18:21",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 470,
     "aciklama_message_id": 471,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "fxk8PfhJo1U",
+        "url": "https://youtube.com/shorts/fxk8PfhJo1U",
+        "at": "2026-12-01T17:02:16+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18173993515476024",
+        "url": "https://www.instagram.com/reel/DgaJSB4hB3x/",
+        "at": "2026-12-01T17:02:16+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7714335416794695701",
+        "draft": true,
+        "caption": "Fenerbahçe Chelsea 2008: Kendi kalesine atan Deivid maçı çevirdi\n\nFenerbahçe Chelsea 2008 çeyrek finalinde Deivid önce kendi kalesine attı, sonra 81. dakikada maçı çevirdi. Sence o gecenin asıl kahramanı kim?\n\n📷 Anl55400 (CC BY-SA 4.0)\n\n#fenerbahçechelsea2008 #fenerbahçe #deivid #şampiyonlarligi #bilgimakasi",
+        "at": "2026-12-01T17:02:16+03:00"
+      }
+    },
     "publish_at": "2026-12-01T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-01T14:00:00+00:00",
       "instagram": "2026-12-01T14:00:00+00:00",
       "tiktok": "2026-12-01T14:00:00+00:00"
     },
-    "decided": "2026-11-12T03:11:13+03:00"
+    "decided": "2026-11-12T03:11:13+03:00",
+    "published": "2026-12-01T17:02:16+03:00"
   },
   {
     "tag": "short-20261111-215528",
@@ -2325,17 +2346,38 @@
     "template": "kart",
     "structure": "neden",
     "created": "2026-11-11T21:55:28",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 475,
     "aciklama_message_id": 476,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "wuExebsysJs",
+        "url": "https://youtube.com/shorts/wuExebsysJs",
+        "at": "2026-12-01T17:04:08+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18182497681384820",
+        "url": "https://www.instagram.com/reel/DgaJi_mNCjr/",
+        "at": "2026-12-01T17:04:08+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7714335972468770836",
+        "draft": true,
+        "caption": "GTA ne demek? Oyunun adı gerçek bir suçtan geliyor\n\nGTA ne demek? Grand Theft Auto, ABD'de araba hırsızlığı suçunun adı ve kökü Orta Çağ İngiltere'sine uzanıyor. GTA 6'da ilk çalacağın araba hangisi?\n\n📷 Jonathan Billinger (CC BY-SA 2.0), North Lincolnshire Museum, Martin Forema (CC BY-SA 4.0), weiss_paarz_photos (CC BY-SA 2.0)\n\n#gtanedemek #gta6 #grandtheftauto #rockstargames #bilgimakasi",
+        "at": "2026-12-01T17:04:08+03:00"
+      }
+    },
     "publish_at": "2026-12-01T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-01T14:00:00+00:00",
       "instagram": "2026-12-01T14:00:00+00:00",
       "tiktok": "2026-12-01T14:00:00+00:00"
     },
-    "decided": "2026-11-12T03:11:08+03:00"
+    "decided": "2026-11-12T03:11:08+03:00",
+    "published": "2026-12-01T17:04:08+03:00"
   },
   {
     "tag": "short-20261112-142054",
