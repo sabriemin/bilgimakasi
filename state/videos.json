@@ -2877,17 +2877,38 @@
     "template": "dosya",
     "structure": "efsane",
     "created": "2026-11-29T14:48:21",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 616,
     "aciklama_message_id": 617,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "JP9lHKYpr7k",
+        "url": "https://youtube.com/shorts/JP9lHKYpr7k",
+        "at": "2026-12-01T12:01:17+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17947415715360947",
+        "url": "https://www.instagram.com/reel/DgZm5b8s0oF/",
+        "at": "2026-12-01T12:01:17+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7714257956182853652",
+        "draft": true,
+        "caption": "Noel Baba'nın gerçek kökeni: Kuzey Kutbu değil, Antalya Demre\n\nNoel Baba'nın gerçek kökeni Kuzey Kutbu değil, Patara'da doğup Demre'de piskopos olan Aziz Nikolaos. Sence onu Kuzey Kutbu'na kim taşıdı?\n\n📷 Juergen Lindert – Lindi44 (CC BY-SA 3.0), Buğra Kaan Ersoy (CC BY-SA 4.0)\n\n#noelbabanıngerçekkökeni #noelbaba #demre #EfsaneMiGerçekMi #bilgimakasi",
+        "at": "2026-12-01T12:01:17+03:00"
+      }
+    },
     "publish_at": "2026-12-01T09:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-01T09:00:00+00:00",
       "instagram": "2026-12-01T09:00:00+00:00",
       "tiktok": "2026-12-01T09:00:00+00:00"
     },
-    "decided": "2026-11-30T01:11:08+03:00"
+    "decided": "2026-11-30T01:11:08+03:00",
+    "published": "2026-12-01T12:01:17+03:00"
   },
   {
     "tag": "short-20261129-221030",
