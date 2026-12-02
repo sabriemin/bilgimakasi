@@ -2387,17 +2387,38 @@
     "template": "gazete",
     "structure": "hikaye",
     "created": "2026-11-12T14:20:54",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 481,
     "aciklama_message_id": 482,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "pRhF9Sn4SSc",
+        "url": "https://youtube.com/shorts/pRhF9Sn4SSc",
+        "at": "2026-12-02T17:01:32+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18079398611733549",
+        "url": "https://www.instagram.com/reel/DgcuB-MJMMF/",
+        "at": "2026-12-02T17:01:32+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7714706348855855112",
+        "draft": true,
+        "caption": "Fransa horoz sembolü nereden geliyor? Latince bir kelime oyunu\n\nFransa horoz sembolü, Latincede gallus kelimesinin hem horoz hem Galyalı anlamına gelmesinden doğan bir kelime oyunu. Sence 15 Kasım'da Bordeaux'da horoz öter mi?\n\n📷 Jean-Marie DAVID Dinkley (CC BY-SA 4.0), Cayambe (CC BY-SA 3.0), Dennis G. Jarvis (CC BY-SA 2.0)\n\n#fransahorozsembolü #fransa #uluslarligi #futbol #bilgimakasi",
+        "at": "2026-12-02T17:01:32+03:00"
+      }
+    },
     "publish_at": "2026-12-02T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-02T14:00:00+00:00",
       "instagram": "2026-12-02T14:00:00+00:00",
       "tiktok": "2026-12-02T14:00:00+00:00"
     },
-    "decided": "2026-11-12T21:02:24+03:00"
+    "decided": "2026-11-12T21:02:24+03:00",
+    "published": "2026-12-02T17:01:32+03:00"
   },
   {
     "tag": "short-20261112-215228",
