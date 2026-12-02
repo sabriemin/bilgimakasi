@@ -2997,5 +2997,18 @@
     "telegram_message_id": 625,
     "aciklama_message_id": 626,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261202-004422",
+    "title": "Spotify adı nereden geliyor? Yanlış duyulan bir kelimeden",
+    "topic": "Spotify adının kökeni: Daniel Ek'in Martin Lorentzon'un bağırdığı bir ismi yanlış duyup 'Spotify' anlaması, Google'da hiç sonuç çıkmayınca alan adlarını dakikalar içinde kaydetmeleri ve sonradan 'spot + identify' açıklamasını uydurmaları",
+    "category": "ekonomi ve markalar",
+    "template": "retro",
+    "structure": "hikaye",
+    "created": "2026-12-02T00:44:21",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 630,
+    "aciklama_message_id": 631,
+    "platforms": {}
   }
 ]
