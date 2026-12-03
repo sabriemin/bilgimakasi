@@ -2524,17 +2524,38 @@
     "template": "kart",
     "structure": "neden",
     "created": "2026-11-14T12:53:28",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 521,
     "aciklama_message_id": 522,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "rfBBk9ongTA",
+        "url": "https://youtube.com/shorts/rfBBk9ongTA",
+        "at": "2026-12-03T17:01:30+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17924123172456702",
+        "url": "https://www.instagram.com/reel/DgfS0n-NrgT/",
+        "at": "2026-12-03T17:01:30+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7715077391500920839",
+        "draft": true,
+        "caption": "F Klavye Nedir? QWERTY'ye Türkiye'nin Verdiği Cevap\n\nF klavye nedir, Türkçenin harf sıklığına göre nasıl tasarlandı ve neden sesli harflerin hepsi solda? Sen Q mu kullanıyorsun, F mi?\n\n#fklavyenedir #fklavye #ihsansıtkıyener #klavye #bilgimakasi",
+        "at": "2026-12-03T17:01:30+03:00"
+      }
+    },
     "publish_at": "2026-12-03T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-03T14:00:00+00:00",
       "instagram": "2026-12-03T14:00:00+00:00",
       "tiktok": "2026-12-03T14:00:00+00:00"
     },
-    "decided": "2026-11-14T22:40:45+03:00"
+    "decided": "2026-11-14T22:40:45+03:00",
+    "published": "2026-12-03T17:01:30+03:00"
   },
   {
     "tag": "short-20261114-194503",
