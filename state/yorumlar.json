@@ -32,7 +32,8 @@
   "yt:UgyEQDkjWyG4GbcP5Gh4AaABAg",
   "ig:18033179714875666",
   "ig:18197547727400590",
-  "ig:17998142919099548"
+  "ig:17998142919099548",
+  "ig:18159976120458053"
  ],
  "pending": {
   "3": {
@@ -190,6 +191,18 @@
    "reply": "QWERTZ'in de kendine göre mantığı var: Almancada Z, Y'den çok daha sık geçtiği için yerleri değişmiş. Sen F klavyeyi hiç denedin mi?",
    "message_id": 643,
    "created": "2026-12-03T17:11:19"
+  },
+  "34": {
+   "id": "ig:18159976120458053",
+   "platform": "instagram",
+   "parent": "18159976120458053",
+   "tag": "short-20261114-125328",
+   "video": "F Klavye Nedir? QWERTY'ye Türkiye'nin Verdiği Cevap",
+   "author": "kaan_alp_yurdakul",
+   "text": "Q",
+   "reply": "Q takımından bir ses daha 😄 Peki F klavyeyi hiç denediniz mi, yoksa alışkanlık ağır mı basıyor?",
+   "message_id": 644,
+   "created": "2026-12-03T19:29:08"
   }
  }
 }
