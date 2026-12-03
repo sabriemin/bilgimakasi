@@ -3099,5 +3099,18 @@
       "tiktok": "2026-12-22T14:00:00+00:00"
     },
     "decided": "2026-12-03T17:03:24+03:00"
+  },
+  {
+    "tag": "short-20261203-171024",
+    "title": "Aziz Sancar Nobel madalyası Anıtkabir'de, ikisi ise asitte saklandı",
+    "topic": "Nobel madalyalarının sıra dışı yolculukları: Aziz Sancar'ın madalyasını 2016'da Anıtkabir'e bağışlaması, George de Hevesy'nin 1940'ta Kopenhag'da von Laue ve Franck'in altın madalyalarını Nazilerden saklamak için kral suyunda eritmesi ve savaştan sonra aynı altından yeniden basılmaları",
+    "category": "tarih",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-03T17:10:24",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 641,
+    "aciklama_message_id": 642,
+    "platforms": {}
   }
 ]
