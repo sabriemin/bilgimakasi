@@ -3149,9 +3149,16 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-12-04T06:39:35",
-    "status": "onay_bekliyor",
+    "status": "zamanlandi",
     "telegram_message_id": 645,
     "aciklama_message_id": 646,
-    "platforms": {}
+    "platforms": {},
+    "publish_at": "2026-12-24T14:00:00+00:00",
+    "schedule": {
+      "youtube": "2026-12-24T14:00:00+00:00",
+      "instagram": "2026-12-24T14:00:00+00:00",
+      "tiktok": "2026-12-24T14:00:00+00:00"
+    },
+    "decided": "2026-12-04T23:26:56+03:00"
   }
 ]
