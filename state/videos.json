@@ -3160,5 +3160,18 @@
       "tiktok": "2026-12-24T14:00:00+00:00"
     },
     "decided": "2026-12-04T23:26:56+03:00"
+  },
+  {
+    "tag": "short-20261204-222617",
+    "title": "Kar neden beyaz görünüyor? Aslında şeffaf, kutup ayısı da öyle",
+    "topic": "Kar aslında beyaz değil: kar taneleri şeffaf buz kristalleridir ve ışığı her yöne saçtıkları için beyaz görünürler; kutup ayısının tüyleri de renksiz ve içi boştur (1978 yazında San Diego Hayvanat Bahçesi'nde bu boşluklarda alg üreyince üç ayı yeşile döndü), kürkün altındaki deri ise simsiyahtır",
+    "category": "bilim",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-04T22:26:17",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 652,
+    "aciklama_message_id": 653,
+    "platforms": {}
   }
 ]
