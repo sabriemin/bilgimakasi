@@ -2565,17 +2565,38 @@
     "template": "kart",
     "structure": "neden",
     "created": "2026-11-14T19:45:03",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 525,
     "aciklama_message_id": 526,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "nT4bpDcMMqY",
+        "url": "https://youtube.com/shorts/nT4bpDcMMqY",
+        "at": "2026-12-04T17:01:35+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18123427301063508",
+        "url": "https://www.instagram.com/reel/Dgh3nj9hivL/",
+        "at": "2026-12-04T17:01:35+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7715448571411335176",
+        "draft": true,
+        "caption": "Plaka kodları nasıl verildi? Kahramanmaraş neden 46?\n\nPlaka kodları nasıl verildi, Kahramanmaraş neden 46 aldı? Cevap 1962'deki il adlarında saklı. Senin şehrinin plakası neyi saklıyor?\n\n📷 MUSTAFA TOR (CC BY-SA 2.5)\n\n#plakakodlarınasılverildi #plakakodları #kahramanmaraş #coğrafya #bilgimakasi",
+        "at": "2026-12-04T17:01:35+03:00"
+      }
+    },
     "publish_at": "2026-12-04T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-04T14:00:00+00:00",
       "instagram": "2026-12-04T14:00:00+00:00",
       "tiktok": "2026-12-04T14:00:00+00:00"
     },
-    "decided": "2026-11-14T22:46:16+03:00"
+    "decided": "2026-11-14T22:46:16+03:00",
+    "published": "2026-12-04T17:01:35+03:00"
   },
   {
     "tag": "short-20261115-200813",
