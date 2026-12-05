@@ -3063,10 +3063,17 @@
     "template": "dosya",
     "structure": "efsane",
     "created": "2026-12-01T05:27:35",
-    "status": "onay_bekliyor",
+    "status": "zamanlandi",
     "telegram_message_id": 625,
     "aciklama_message_id": 626,
-    "platforms": {}
+    "platforms": {},
+    "publish_at": "2026-12-08T09:00:00+00:00",
+    "schedule": {
+      "youtube": "2026-12-08T09:00:00+00:00",
+      "instagram": "2026-12-08T09:00:00+00:00",
+      "tiktok": "2026-12-08T09:00:00+00:00"
+    },
+    "decided": "2026-12-06T01:00:00+03:00"
   },
   {
     "tag": "short-20261202-004422",
