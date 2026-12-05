@@ -3214,5 +3214,18 @@
       "tiktok": "2026-12-25T14:00:00+00:00"
     },
     "decided": "2026-12-06T00:56:50+03:00"
+  },
+  {
+    "tag": "short-20261205-221639",
+    "title": "Hamilton İstanbul Park'ta buz gibi asfaltta nasıl şampiyon oldu?",
+    "topic": "Lewis Hamilton'ın 2020 Türkiye GP'sinde, yarıştan iki hafta önce yenilenip yağmurda buz gibi kayganlaşan İstanbul Park asfaltında altıncı sıradan kalkıp aynı ara lastiklerle 50 tur dönerek 7. dünya şampiyonluğunu kazanması ve Schumacher'in rekoruna ortak olması; pistin dört apeksli 8. virajı ve Formula 1'in 2027'de İstanbul'a dönüşü",
+    "category": "spor",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-05T22:16:39",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 664,
+    "aciklama_message_id": 665,
+    "platforms": {}
   }
 ]
