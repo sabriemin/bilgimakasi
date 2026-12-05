@@ -3173,5 +3173,18 @@
     "telegram_message_id": 652,
     "aciklama_message_id": 653,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261205-150141",
+    "title": "Plastik pipet yasağı ve bükülen pipeti icat ettiren küçük kız",
+    "topic": "Plastik pipet yasağının Resmî Gazete'de yayımlandığı gün bükülebilir pipetin hikâyesi: Joseph Friedman'ın 1930'larda kızı Judith düz pipetle zorlanınca pipete vida sokup diş ipiyle oluklar açması, ilk müşterinin 1947'de bir hastane olması ve yeni yönetmeliğin tıbbi pipetleri yasak dışında bırakması",
+    "category": "icatlar",
+    "template": "gazete",
+    "structure": "hikaye",
+    "created": "2026-12-05T15:01:41",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 655,
+    "aciklama_message_id": 656,
+    "platforms": {}
   }
 ]
