@@ -3182,9 +3182,16 @@
     "template": "gazete",
     "structure": "hikaye",
     "created": "2026-12-05T15:01:41",
-    "status": "onay_bekliyor",
+    "status": "zamanlandi",
     "telegram_message_id": 655,
     "aciklama_message_id": 656,
-    "platforms": {}
+    "platforms": {},
+    "publish_at": "2026-12-25T14:00:00+00:00",
+    "schedule": {
+      "youtube": "2026-12-25T14:00:00+00:00",
+      "instagram": "2026-12-25T14:00:00+00:00",
+      "tiktok": "2026-12-25T14:00:00+00:00"
+    },
+    "decided": "2026-12-06T00:56:50+03:00"
   }
 ]
