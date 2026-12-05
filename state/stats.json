@@ -1,11 +1,11 @@
 {
- "time": "2026-11-27T02:11+03:00",
+ "time": "2026-12-06T00:57+03:00",
  "platforms": {
   "youtube": {
    "account": {
-    "followers": 924,
-    "views": 32402,
-    "videos": 55
+    "followers": 926,
+    "views": 41081,
+    "videos": 64
    },
    "videos": {
     "short-20261104-1307": {
@@ -14,7 +14,7 @@
      "comments": 0
     },
     "short-20261104-1839": {
-     "views": 367,
+     "views": 370,
      "likes": 0,
      "comments": 0
     },
@@ -24,12 +24,12 @@
      "comments": 0
     },
     "short-20261104-2033": {
-     "views": 1206,
+     "views": 1214,
      "likes": 20,
      "comments": 0
     },
     "short-20261104-2048": {
-     "views": 599,
+     "views": 604,
      "likes": 7,
      "comments": 0
     },
@@ -39,7 +39,7 @@
      "comments": 1
     },
     "short-20261104-211525": {
-     "views": 1137,
+     "views": 1142,
      "likes": 6,
      "comments": 0
     },
@@ -54,7 +54,7 @@
      "comments": 0
     },
     "short-20261105-043425": {
-     "views": 418,
+     "views": 432,
      "likes": 2,
      "comments": 0
     },
@@ -64,7 +64,7 @@
      "comments": 0
     },
     "short-20261105-134746": {
-     "views": 66,
+     "views": 67,
      "likes": 0,
      "comments": 0
     },
@@ -74,7 +74,7 @@
      "comments": 0
     },
     "short-20261105-172956": {
-     "views": 114,
+     "views": 117,
      "likes": 0,
      "comments": 0
     },
@@ -89,22 +89,22 @@
      "comments": 0
     },
     "short-20261105-221556": {
-     "views": 996,
+     "views": 997,
      "likes": 9,
      "comments": 2
     },
     "short-20261105-230258": {
-     "views": 1077,
+     "views": 1078,
      "likes": 7,
      "comments": 0
     },
     "short-20261105-232827": {
-     "views": 64,
+     "views": 65,
      "likes": 0,
      "comments": 0
     },
     "short-20261106-010026": {
-     "views": 955,
+     "views": 960,
      "likes": 1,
      "comments": 0
     },
@@ -114,32 +114,32 @@
      "comments": 0
     },
     "short-20261106-035745": {
-     "views": 220,
+     "views": 225,
      "likes": 2,
      "comments": 1
     },
     "short-20261106-035746": {
-     "views": 103,
+     "views": 108,
      "likes": 0,
      "comments": 0
     },
     "short-20261106-042045": {
-     "views": 1233,
+     "views": 1249,
      "likes": 20,
      "comments": 0
     },
     "short-20261106-042433": {
-     "views": 931,
+     "views": 939,
      "likes": 15,
      "comments": 0
     },
     "short-20261106-133143": {
-     "views": 910,
+     "views": 932,
      "likes": 3,
      "comments": 0
     },
     "short-20261106-204310": {
-     "views": 928,
+     "views": 954,
      "likes": 5,
      "comments": 7
     },
@@ -154,17 +154,17 @@
      "comments": 0
     },
     "short-20261106-205012": {
-     "views": 31,
+     "views": 33,
      "likes": 0,
      "comments": 0
     },
     "short-20261106-210418": {
-     "views": 1019,
+     "views": 1021,
      "likes": 10,
      "comments": 0
     },
     "short-20261106-210533": {
-     "views": 267,
+     "views": 273,
      "likes": 0,
      "comments": 0
     },
@@ -184,12 +184,12 @@
      "comments": 0
     },
     "short-20261106-211742": {
-     "views": 1212,
+     "views": 1235,
      "likes": 10,
      "comments": 0
     },
     "short-20261106-212431": {
-     "views": 5,
+     "views": 7,
      "likes": 0,
      "comments": 0
     },
@@ -199,7 +199,7 @@
      "comments": 0
     },
     "short-20261106-213920": {
-     "views": 43,
+     "views": 48,
      "likes": 0,
      "comments": 0
     },
@@ -209,22 +209,22 @@
      "comments": 0
     },
     "short-20261107-191636": {
-     "views": 1271,
-     "likes": 9,
+     "views": 1272,
+     "likes": 8,
      "comments": 0
     },
     "short-20261107-234906": {
-     "views": 934,
+     "views": 936,
      "likes": 5,
      "comments": 0
     },
     "short-20261107-235223": {
-     "views": 1335,
+     "views": 1525,
      "likes": 3,
      "comments": 3
     },
     "short-20261107-235436": {
-     "views": 812,
+     "views": 813,
      "likes": 3,
      "comments": 1
     },
@@ -234,27 +234,52 @@
      "comments": 0
     },
     "short-20261108-180356": {
-     "views": 110,
+     "views": 113,
      "likes": 0,
      "comments": 0
     },
     "short-20261108-192325": {
-     "views": 407,
-     "likes": 5,
+     "views": 550,
+     "likes": 6,
      "comments": 0
     },
     "short-20261109-144102": {
-     "views": 622,
+     "views": 1037,
      "likes": 3,
      "comments": 1
+    },
+    "short-20261109-235146": {
+     "views": 1090,
+     "likes": 10,
+     "comments": 0
     },
     "short-20261110-095122": {
      "views": 1629,
      "likes": 17,
      "comments": 3
     },
+    "short-20261110-140451": {
+     "views": 699,
+     "likes": 9,
+     "comments": 0
+    },
     "short-20261110-211659": {
      "views": 12,
+     "likes": 0,
+     "comments": 0
+    },
+    "short-20261111-131821": {
+     "views": 1025,
+     "likes": 8,
+     "comments": 0
+    },
+    "short-20261111-215528": {
+     "views": 974,
+     "likes": 4,
+     "comments": 0
+    },
+    "short-20261112-142054": {
+     "views": 10,
      "likes": 0,
      "comments": 0
     },
@@ -268,32 +293,52 @@
      "likes": 0,
      "comments": 0
     },
+    "short-20261114-125328": {
+     "views": 857,
+     "likes": 5,
+     "comments": 1
+    },
+    "short-20261114-194503": {
+     "views": 958,
+     "likes": 4,
+     "comments": 1
+    },
     "short-20261117-151546": {
-     "views": 121,
+     "views": 123,
      "likes": 0,
      "comments": 0
     },
     "short-20261119-100743": {
-     "views": 2331,
+     "views": 2349,
      "likes": 14,
      "comments": 2
     },
     "short-20261124-164510": {
-     "views": 1026,
+     "views": 1027,
      "likes": 3,
+     "comments": 0
+    },
+    "short-20261125-162913": {
+     "views": 1086,
+     "likes": 8,
+     "comments": 0
+    },
+    "short-20261129-144821": {
+     "views": 412,
+     "likes": 1,
      "comments": 0
     }
    }
   },
   "instagram": {
    "account": {
-    "followers": 77,
-    "videos": 55,
-    "views": 39435,
-    "likes": 334,
-    "comments": 12,
-    "saves": 72,
-    "shares": 78
+    "followers": 80,
+    "videos": 64,
+    "views": 46293,
+    "likes": 387,
+    "comments": 20,
+    "saves": 78,
+    "shares": 79
    },
    "videos": {
     "short-20261104-1307": {
@@ -318,7 +363,7 @@
      "shares": 7
     },
     "short-20261104-2033": {
-     "views": 2313,
+     "views": 2314,
      "likes": 56,
      "comments": 4,
      "saves": 7,
@@ -486,7 +531,7 @@
      "shares": 1
     },
     "short-20261106-204453": {
-     "views": 1449,
+     "views": 1450,
      "likes": 6,
      "comments": 0,
      "saves": 3,
@@ -632,6 +677,13 @@
      "saves": 0,
      "shares": 0
     },
+    "short-20261109-235146": {
+     "views": 1282,
+     "likes": 12,
+     "comments": 4,
+     "saves": 2,
+     "shares": 0
+    },
     "short-20261110-095122": {
      "views": 1814,
      "likes": 43,
@@ -639,11 +691,39 @@
      "saves": 5,
      "shares": 1
     },
+    "short-20261110-140451": {
+     "views": 1190,
+     "likes": 13,
+     "comments": 0,
+     "saves": 1,
+     "shares": 0
+    },
     "short-20261110-211659": {
      "views": 950,
      "likes": 1,
      "comments": 0,
      "saves": 0,
+     "shares": 0
+    },
+    "short-20261111-131821": {
+     "views": 732,
+     "likes": 8,
+     "comments": 0,
+     "saves": 1,
+     "shares": 0
+    },
+    "short-20261111-215528": {
+     "views": 1264,
+     "likes": 6,
+     "comments": 0,
+     "saves": 1,
+     "shares": 0
+    },
+    "short-20261112-142054": {
+     "views": 731,
+     "likes": 5,
+     "comments": 0,
+     "saves": 1,
      "shares": 0
     },
     "short-20261113-134422": {
@@ -658,6 +738,20 @@
      "likes": 3,
      "comments": 0,
      "saves": 1,
+     "shares": 0
+    },
+    "short-20261114-125328": {
+     "views": 1191,
+     "likes": 6,
+     "comments": 4,
+     "saves": 0,
+     "shares": 1
+    },
+    "short-20261114-194503": {
+     "views": 151,
+     "likes": 1,
+     "comments": 0,
+     "saves": 0,
      "shares": 0
     },
     "short-20261117-151546": {
@@ -680,157 +774,171 @@
      "comments": 0,
      "saves": 0,
      "shares": 0
+    },
+    "short-20261125-162913": {
+     "views": 139,
+     "likes": 1,
+     "comments": 0,
+     "saves": 0,
+     "shares": 0
+    },
+    "short-20261129-144821": {
+     "views": 176,
+     "likes": 1,
+     "comments": 0,
+     "saves": 0,
+     "shares": 0
     }
    }
   },
   "tiktok": {
    "account": {
-    "followers": 92,
-    "likes": 1782,
-    "videos": 53,
-    "views": 8202,
+    "followers": 94,
+    "likes": 1827,
+    "videos": 60,
+    "views": 7582,
     "comments": 0,
     "shares": 2
    },
    "videos": {},
    "list": [
     {
+     "title": "Plaka kodları nasıl verildi? Kahramanmaraş neden 46? Plaka k",
+     "views": 315,
+     "likes": 6,
+     "comments": 0,
+     "shares": 0
+    },
+    {
+     "title": "F Klavye Nedir? QWERTY'ye Türkiye'nin Verdiği Cevap F klavye",
+     "views": 419,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0
+    },
+    {
+     "title": "GTA ne demek? Oyunun adı gerçek bir suçtan geliyor GTA ne de",
+     "views": 335,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0
+    },
+    {
+     "title": "Fenerbahçe Chelsea 2008: Kendi kalesine atan Deivid maçı çev",
+     "views": 326,
+     "likes": 9,
+     "comments": 0,
+     "shares": 0
+    },
+    {
+     "title": "Noel Baba'nın gerçek kökeni: Kuzey Kutbu değil, Antalya Demr",
+     "views": 338,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0
+    },
+    {
+     "title": "Beşiktaş'a neden Kara Kartal deniyor? Lakabı bir balıkçı ver",
+     "views": 332,
+     "likes": 9,
+     "comments": 0,
+     "shares": 0
+    },
+    {
+     "title": "Türkiye Fransa'yı yendi: Tarihteki tek zafer Konya'da geldi ",
+     "views": 420,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0
+    },
+    {
      "title": "Galatasaray Aston Villa: Kupayı 2. Maçındaki Kaleci Kazandır",
-     "views": 263,
+     "views": 264,
      "likes": 2,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Zeigarnik Etkisi: Garson Ödenen Siparişi Neden Unutur? Zeiga",
-     "views": 351,
+     "views": 373,
      "likes": 7,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Altın ayarı ne demek? 14 ayarın neredeyse yarısı altın değil",
-     "views": 457,
+     "views": 468,
      "likes": 2,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Kruvasan Osmanlı hilali yüzünden mi doğdu? Efsane mi, gerçek",
-     "views": 325,
+     "views": 328,
      "likes": 0,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Öğretmenler Günü neden 24 Kasım? Cevap 1928'de saklı Öğretme",
-     "views": 407,
+     "views": 419,
      "likes": 16,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Plüton adını kim verdi? Kahvaltıdaki 11 yaşında bir kız Plüt",
-     "views": 365,
+     "views": 367,
      "likes": 13,
      "comments": 0,
      "shares": 1
     },
     {
      "title": "GTA 6 satış rekoru: 13 yıllık GTA V rekoru kırılacak mı? GTA",
-     "views": 397,
+     "views": 398,
      "likes": 9,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Yapraklar neden sararır? Sarı yaz boyunca oradaydı | Bölüm 2",
-     "views": 300,
+     "views": 302,
      "likes": 6,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Porsche logosundaki at nereden geliyor? Cevap bir şehrin adı",
-     "views": 493,
+     "views": 495,
      "likes": 4,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Godzilla kükremesi nasıl yapıldı? Cevap bir kontrbasta saklı",
-     "views": 449,
+     "views": 464,
      "likes": 5,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Houston Rockets adı nereden geliyor? Cevap NASA değil Housto",
-     "views": 388,
+     "views": 390,
      "likes": 1,
      "comments": 0,
      "shares": 0
     },
     {
      "title": "Yapraklar neden sararır? Sarı yaz boyunca oradaydı | Bölüm 1",
-     "views": 402,
+     "views": 404,
      "likes": 14,
      "comments": 0,
      "shares": 1
     },
     {
      "title": "Jeremy Bentham: Panoptikon'u Tasarlayan Adam Hâlâ Cam Kutuda",
-     "views": 419,
+     "views": 425,
      "likes": 3,
-     "comments": 0,
-     "shares": 0
-    },
-    {
-     "title": "Duvara dübel nasıl takılır? Tozu yere düşürmeden Duvara dübe",
-     "views": 393,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0
-    },
-    {
-     "title": "Lodos ne demek? Adı bir Yunan rüzgâr tanrısından geliyor Lod",
-     "views": 623,
-     "likes": 10,
-     "comments": 0,
-     "shares": 0
-    },
-    {
-     "title": "Boğaz alt akıntısı: Dipte ters yöne akan gizli nehir Boğaz a",
-     "views": 439,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0
-    },
-    {
-     "title": "Napolyon kısa mıydı? Onu bir ölçü birimi küçülttü Napolyon k",
-     "views": 462,
-     "likes": 6,
-     "comments": 0,
-     "shares": 0
-    },
-    {
-     "title": "Kanın temizlik yolculuğu: 6 durak | Bölüm 2/2 Mini Belgesel ",
-     "views": 156,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0
-    },
-    {
-     "title": "Kırat nereden gelir? Eşit sanılan keçiboynuzu çekirdekleri K",
-     "views": 383,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0
-    },
-    {
-     "title": "Telefonda hızlı yazma: Klavyedeki gizli fare ve 3 kısayol da",
-     "views": 730,
-     "likes": 6,
      "comments": 0,
      "shares": 0
     }
@@ -886,12 +994,21 @@
   "short-20261108-180356": "Hindi kelimesinin kökeni: Biz Hintli dedik, İngilizler Türkiye",
   "short-20261108-192325": "10 TL arkasındaki formül: Cahit Arf'ın Arf değişmezi",
   "short-20261109-144102": "Nutella'nın hikâyesi: Savaş, kakao kıtlığı ve Türk fındığı",
+  "short-20261109-235146": "Türkiye Fransa'yı yendi: Tarihteki tek zafer Konya'da geldi",
   "short-20261110-095122": "10 Kasım Atatürk: Türkiye onu iki kez uğurladı",
+  "short-20261110-140451": "Göztepe Avrupa yarı finali: Fenerbahçe ve Galatasaray'dan önce!",
   "short-20261110-211659": "Houston Rockets adı nereden geliyor? Cevap NASA değil",
+  "short-20261111-131821": "Fenerbahçe Chelsea 2008: Kendi kalesine atan Deivid maçı çevirdi",
+  "short-20261111-215528": "GTA ne demek? Oyunun adı gerçek bir suçtan geliyor",
+  "short-20261112-142054": "Fransa horoz sembolü nereden geliyor? Latince bir kelime oyunu",
   "short-20261113-134422": "Lodos ne demek? Adı bir Yunan rüzgâr tanrısından geliyor",
   "short-20261113-211734": "Boğaz alt akıntısı: Dipte ters yöne akan gizli nehir",
+  "short-20261114-125328": "F Klavye Nedir? QWERTY'ye Türkiye'nin Verdiği Cevap",
+  "short-20261114-194503": "Plaka kodları nasıl verildi? Kahramanmaraş neden 46?",
   "short-20261117-151546": "Kruvasan Osmanlı hilali yüzünden mi doğdu? Efsane mi, gerçek mi?",
   "short-20261119-100743": "GTA 6 satış rekoru: 13 yıllık GTA V rekoru kırılacak mı?",
-  "short-20261124-164510": "Galatasaray Aston Villa: Kupayı 2. Maçındaki Kaleci Kazandırdı"
+  "short-20261124-164510": "Galatasaray Aston Villa: Kupayı 2. Maçındaki Kaleci Kazandırdı",
+  "short-20261125-162913": "Beşiktaş'a neden Kara Kartal deniyor? Lakabı bir balıkçı verdi",
+  "short-20261129-144821": "Noel Baba'nın gerçek kökeni: Kuzey Kutbu değil, Antalya Demre"
  }
 }
