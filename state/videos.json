@@ -3246,5 +3246,18 @@
     "status": "onay_bekliyor",
     "telegram_message_id": 667,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261206-221739",
+    "title": "San Marino Türkiye maçı: Tarihindeki ilk puanını bizden aldı",
+    "topic": "San Marino'nun tarihindeki ilk puanını Türkiye'den alması: 10 Mart 1993'te Serravalle'de oynanan Dünya Kupası eleme maçının 0-0 bitmesi, ikinci puan için 2001'e (Letonya 1-1) ve turnuva maçlarındaki ilk galibiyet için 2024'e kadar beklenmesi (gündem: EURO 2028 kurasında Türkiye ile San Marino yine aynı grupta)",
+    "category": "spor",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-06T22:17:39",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 668,
+    "aciklama_message_id": 669,
+    "platforms": {}
   }
 ]
