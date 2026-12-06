@@ -3243,9 +3243,16 @@
     "template": "kolaj",
     "structure": "hikaye",
     "created": "2026-12-06T15:03:25",
-    "status": "onay_bekliyor",
+    "status": "zamanlandi",
     "telegram_message_id": 667,
-    "platforms": {}
+    "platforms": {},
+    "publish_at": "2026-12-31T14:00:00+00:00",
+    "schedule": {
+      "youtube": "2026-12-31T14:00:00+00:00",
+      "instagram": "2026-12-31T14:00:00+00:00",
+      "tiktok": "2026-12-31T14:00:00+00:00"
+    },
+    "decided": "2026-12-07T01:25:21+03:00"
   },
   {
     "tag": "short-20261206-221739",
