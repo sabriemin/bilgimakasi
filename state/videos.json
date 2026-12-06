@@ -3234,5 +3234,17 @@
       "tiktok": "2026-12-30T14:00:00+00:00"
     },
     "decided": "2026-12-06T01:17:09+03:00"
+  },
+  {
+    "tag": "short-20261206-150325",
+    "title": "İstanbul Boğazı dondu mu? 1954'te karşıya yürüyerek geçildi",
+    "topic": "1954 kışında İstanbul Boğazı'nın buzla kapanması: donan Tuna'dan kopan buz kütlelerinin Karadeniz'den Boğaz'a inmesi, vapur seferlerinin durması ve gazetelere göre insanların Rumelikavağı ile Poyrazköy arasında buzun üstünden yürüyerek karşıya geçmesi",
+    "category": "tarih",
+    "template": "kolaj",
+    "structure": "hikaye",
+    "created": "2026-12-06T15:03:25",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 667,
+    "platforms": {}
   }
 ]
