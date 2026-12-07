@@ -2606,17 +2606,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-11-15T20:08:13",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 532,
     "aciklama_message_id": 533,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "tsFIPQFK2D0",
+        "url": "https://youtube.com/shorts/tsFIPQFK2D0",
+        "at": "2026-12-07T17:02:07+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18115914836246222",
+        "url": "https://www.instagram.com/reel/DgpmFRPRd5m/",
+        "at": "2026-12-07T17:02:07+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7716561844391004167",
+        "draft": true,
+        "caption": "Rocky'nin gerçek hikayesi: Stallone köpeğini 40 dolara sattı\n\nRocky'nin gerçek hikayesi: Stallone köpeğini 40 dolara sattı, senaryoyu üç buçuk günde yazdı ve başrol için yüz binlerce doları geri çevirdi. Sen olsan o parayı alır mıydın?\n\n📷 Dough4872 (CC BY-SA 4.0)\n\n#rockygerçekhikayesi #rocky #sylvesterstallone #sinema #bilgimakasi",
+        "at": "2026-12-07T17:02:07+03:00"
+      }
+    },
     "publish_at": "2026-12-07T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-07T14:00:00+00:00",
       "instagram": "2026-12-07T14:00:00+00:00",
       "tiktok": "2026-12-07T14:00:00+00:00"
     },
-    "decided": "2026-11-16T02:33:06+03:00"
+    "decided": "2026-11-16T02:33:06+03:00",
+    "published": "2026-12-07T17:02:07+03:00"
   },
   {
     "tag": "short-20261116-141833",
