@@ -35,7 +35,8 @@
   "ig:17998142919099548",
   "ig:18159976120458053",
   "yt:UgwA3vyeMA0vdtxT8Q14AaABAg",
-  "yt:UgziMGSotNsJNpCk0dV4AaABAg"
+  "yt:UgziMGSotNsJNpCk0dV4AaABAg",
+  "yt:UgwfVwfyemiAVktunTd4AaABAg"
  ],
  "pending": {
   "3": {
@@ -193,6 +194,18 @@
    "reply": "Şaka bir yana sırrı basit: o dönem adı sadece \"Maraş\"tı, alfabede Manisa'dan sonra geldiği için 46 aldı 😄 Sizce başka hangi plaka koduna böyle anlam yüklenmiş?",
    "message_id": 654,
    "created": "2026-12-04T22:27:07"
+  },
+  "37": {
+   "id": "yt:UgwfVwfyemiAVktunTd4AaABAg",
+   "platform": "youtube",
+   "parent": "UgwfVwfyemiAVktunTd4AaABAg",
+   "tag": "short-20261116-141833",
+   "video": "Kimlik numarası neden hep çift rakamla biter? Cevap bir formülde",
+   "author": "@İts_LunaaOficcall",
+   "text": "Benimkinin sonu çift iki rakam değil bir rakam",
+   "reply": "Burada \"çift\" iki rakam değil, çift sayı anlamında 🙂 Yani son hane hep 0, 2, 4, 6 ya da 8 oluyor. Bir de ilginç bilgi: son hane, ilk 10 hanenin toplamının son basamağına eşit.",
+   "message_id": 683,
+   "created": "2026-12-08T17:29:24"
   }
  }
 }
