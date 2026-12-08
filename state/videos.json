@@ -3084,17 +3084,38 @@
     "template": "dosya",
     "structure": "efsane",
     "created": "2026-12-01T05:27:35",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 625,
     "aciklama_message_id": 626,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "kXfckMbhF9M",
+        "url": "https://youtube.com/shorts/kXfckMbhF9M",
+        "at": "2026-12-08T12:01:23+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18067999343555160",
+        "url": "https://www.instagram.com/reel/DgroeErq6Rj/",
+        "at": "2026-12-08T12:01:23+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7716855558393399348",
+        "draft": true,
+        "caption": "Kartal hikâyesi gerçek mi? 40 yaşında gagasını kıran kartal efsanesi\n\nKartal hikâyesi gerçek mi, yoksa 40 yaşında gagasını kırıp yenilenen kartal bir WhatsApp efsanesi mi? Bu mesaj sana kaç kez geldi?\n\n📷 Garst, Warren, 1922-2016, photographer (CC BY-SA 4.0), Maksim Taraikouski (CC BY 4.0), Michael Gäbler (CC BY 3.0)\n\n#kartalhikayesigerçekmi #kartal #kartalefsanesi #EfsaneMiGerçekMi #bilgimakasi",
+        "at": "2026-12-08T12:01:23+03:00"
+      }
+    },
     "publish_at": "2026-12-08T09:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-08T09:00:00+00:00",
       "instagram": "2026-12-08T09:00:00+00:00",
       "tiktok": "2026-12-08T09:00:00+00:00"
     },
-    "decided": "2026-12-06T01:00:00+03:00"
+    "decided": "2026-12-06T01:00:00+03:00",
+    "published": "2026-12-08T12:01:23+03:00"
   },
   {
     "tag": "short-20261202-004422",
