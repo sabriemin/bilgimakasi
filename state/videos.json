@@ -3385,9 +3385,16 @@
     "template": "dosya",
     "structure": "efsane",
     "created": "2026-12-08T17:28:31",
-    "status": "onay_bekliyor",
+    "status": "zamanlandi",
     "telegram_message_id": 681,
     "aciklama_message_id": 682,
-    "platforms": {}
+    "platforms": {},
+    "publish_at": "2026-12-12T08:30:00+00:00",
+    "schedule": {
+      "youtube": "2026-12-12T08:30:00+00:00",
+      "instagram": "2026-12-12T08:30:00+00:00",
+      "tiktok": "2026-12-12T08:30:00+00:00"
+    },
+    "decided": "2026-12-08T21:18:16+03:00"
   }
 ]
