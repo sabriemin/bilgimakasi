@@ -3307,5 +3307,18 @@
     "telegram_message_id": 673,
     "aciklama_message_id": 674,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261208-040415",
+    "title": "LASK Fenerbahçe maçı öncesi: Avusturya 30 yıldır Fener'i yenemiyor",
+    "topic": "Fenerbahçe Avrupa'da Avusturya takımlarına hiç yenilmedi: 1996'da Viyana'da Rapid Wien karşısında Bolić'in golüyle başlayan seri; Salzburg, Sturm Graz ve Austria Wien maçlarıyla 10 maçta 7 galibiyet, 3 beraberlik (gündem: 9 Aralık LASK–Fenerbahçe, Şampiyonlar Ligi, Linz)",
+    "category": "spor",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-08T04:04:14",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 675,
+    "aciklama_message_id": 676,
+    "platforms": {}
   }
 ]
