@@ -2647,17 +2647,38 @@
     "template": "kart",
     "structure": "neden",
     "created": "2026-11-16T14:18:33",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 537,
     "aciklama_message_id": 538,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "pULwjfJnjPw",
+        "url": "https://youtube.com/shorts/pULwjfJnjPw",
+        "at": "2026-12-08T17:01:36+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18059902949588291",
+        "url": "https://www.instagram.com/reel/DgsKzOhxlRX/",
+        "at": "2026-12-08T17:01:36+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7716932830810556468",
+        "draft": true,
+        "caption": "Kimlik numarası neden hep çift rakamla biter? Cevap bir formülde\n\nKimlik numarası neden hep çift rakamla bitiyor? Cevap, son iki haneyi hesaplayan formülde. Sen bunu daha önce fark etmiş miydin?\n\n📷 Windell Oskay from Sunnyvale, CA, USA (CC BY 2.0), GastelEtzwane (CC BY-SA 4.0)\n\n#kimliknumarasınedençift #tckimliknumarası #kimlikkartı #matematik #bilgimakasi",
+        "at": "2026-12-08T17:01:36+03:00"
+      }
+    },
     "publish_at": "2026-12-08T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-08T14:00:00+00:00",
       "instagram": "2026-12-08T14:00:00+00:00",
       "tiktok": "2026-12-08T14:00:00+00:00"
     },
-    "decided": "2026-11-17T02:45:17+03:00"
+    "decided": "2026-11-17T02:45:17+03:00",
+    "published": "2026-12-08T17:01:36+03:00"
   },
   {
     "tag": "short-20261116-234428",
