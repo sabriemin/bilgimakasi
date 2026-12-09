@@ -3405,12 +3405,16 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-12-09T01:14:43",
-    "status": "onay_bekliyor",
+    "status": "zamanlandi",
     "telegram_message_id": 685,
     "aciklama_message_id": 686,
     "platforms": {},
-    "publish_at": null,
-    "schedule": null,
-    "decided": "2026-12-09T12:33:24+03:00"
+    "publish_at": "2027-01-04T14:00:00+00:00",
+    "schedule": {
+      "youtube": "2027-01-04T14:00:00+00:00",
+      "instagram": "2027-01-04T14:00:00+00:00",
+      "tiktok": "2027-01-04T14:00:00+00:00"
+    },
+    "decided": "2026-12-09T12:34:20+03:00"
   }
 ]
