@@ -3437,5 +3437,18 @@
       "tiktok": "2027-01-04T14:00:00+00:00"
     },
     "decided": "2026-12-09T12:34:20+03:00"
+  },
+  {
+    "tag": "short-20261209-194240",
+    "title": "Barkod 869 Yerli mi? Market Rafındaki Büyük Yanılgı",
+    "topic": "'Barkodu 869 ile başlayan ürün Türkiye'de üretilmiştir' inanışı yanlış: GS1'e göre ilk haneler üretim ülkesini değil, barkod numarasını veren GS1 üye kuruluşunu gösterir; 868-869 GS1 Türkiye'nin önekidir",
+    "category": "ekonomi ve markalar",
+    "template": "dosya",
+    "structure": "efsane",
+    "created": "2026-12-09T19:42:40",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 691,
+    "aciklama_message_id": 692,
+    "platforms": {}
   }
 ]
