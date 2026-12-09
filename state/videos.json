@@ -2688,17 +2688,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-11-16T23:44:28",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 540,
     "aciklama_message_id": 541,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "uajhPrGV0EA",
+        "url": "https://youtube.com/shorts/uajhPrGV0EA",
+        "at": "2026-12-09T17:01:20+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17879575050587409",
+        "url": "https://www.instagram.com/reel/DguvmNMuUCn/",
+        "at": "2026-12-09T17:01:20+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7717303952023128071",
+        "draft": true,
+        "caption": "Harry Potter ve Felsefe Taşı: Bazı Sahneler Neden İki Kez Çekildi?\n\nHarry Potter ve Felsefe Taşı 25 yaşında ve filmin bazı sahneleri iki kez çekildi. Sence hangisi daha güzel: Felsefe Taşı mı, Büyücü Taşı mı?\n\n📷 Saffron Blaze (CC BY-SA 3.0)\n\n#harrypotterfelsefetaşı #harrypotter #sinema #hogwarts #bilgimakasi",
+        "at": "2026-12-09T17:01:20+03:00"
+      }
+    },
     "publish_at": "2026-12-09T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-09T14:00:00+00:00",
       "instagram": "2026-12-09T14:00:00+00:00",
       "tiktok": "2026-12-09T14:00:00+00:00"
     },
-    "decided": "2026-11-17T02:45:58+03:00"
+    "decided": "2026-11-17T02:45:58+03:00",
+    "published": "2026-12-09T17:01:20+03:00"
   },
   {
     "tag": "short-20261117-151546",
