@@ -3396,5 +3396,18 @@
       "tiktok": "2026-12-12T08:30:00+00:00"
     },
     "decided": "2026-12-08T21:18:16+03:00"
+  },
+  {
+    "tag": "short-20261209-011443",
+    "title": "Ajda Pekkan'ın ilk plağı aslında bir Fransız kar şarkısıydı",
+    "topic": "Yılın şarkısı 'Hileli'de söyleyen Ajda Pekkan'ın ilk plağı 1965'teki 'Her Yerde Kar Var': Adamo'nun 'Tombe la neige' şarkısının Türkçesi; 1963'te Ses dergisinin yarışmasında birinci olup önce oyuncu olması ve 'Süperstar' lakabının Hürriyet'in sahibi Erol Simavi'nin 'star demek yetmez' sözünden gelmesi",
+    "category": "sanat ve müzik",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-09T01:14:43",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 685,
+    "aciklama_message_id": 686,
+    "platforms": {}
   }
 ]
