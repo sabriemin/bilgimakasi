@@ -2905,17 +2905,35 @@
     "template": "kart",
     "structure": "neden",
     "created": "2026-11-25T23:36:46",
-    "status": "zamanlandi",
+    "status": "kismen",
     "telegram_message_id": 581,
     "aciklama_message_id": 582,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "zBOaxogfe8c",
+        "url": "https://youtube.com/shorts/zBOaxogfe8c",
+        "at": "2026-12-10T17:01:19+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18619539118064579",
+        "url": "https://www.instagram.com/reel/DgxUY8IQ8PM/",
+        "at": "2026-12-10T17:01:19+03:00"
+      },
+      "tiktok": {
+        "status": "hata",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    },
     "publish_at": "2026-12-10T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-10T14:00:00+00:00",
       "instagram": "2026-12-10T14:00:00+00:00",
       "tiktok": "2026-12-10T14:00:00+00:00"
     },
-    "decided": "2026-11-26T22:14:58+03:00"
+    "decided": "2026-11-26T22:14:58+03:00",
+    "published": "2026-12-10T17:01:19+03:00"
   },
   {
     "tag": "short-20261126-160448",
@@ -2925,17 +2943,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-11-26T16:04:48",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 584,
     "aciklama_message_id": 585,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "L8xbPcbo-AM",
+        "url": "https://youtube.com/shorts/L8xbPcbo-AM",
+        "at": "2026-12-10T17:03:08+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18113519453192085",
+        "url": "https://www.instagram.com/reel/DgxUiBshjeR/",
+        "at": "2026-12-10T17:03:08+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7717675319079389192",
+        "draft": true,
+        "caption": "Türkiye EURO ev sahipliğini tek oyla nasıl kaçırdı?\n\nTürkiye EURO ev sahipliği yarışında EURO 2016'yı Fransa'ya tek oyla, 7-6 kaybetti. Sence 2032'de kupayı evimizde kaldırabilir miyiz?\n\n📷 Валерий Дед (CC BY 3.0), Arne Müseler (CC BY-SA 3.0 de), Terragio67 (CC BY-SA 4.0), Tobi 87 (CC BY 3.0), Messapi, cropped by Blackcat (CC BY-SA 4.0)\n\n#türkiyeeuroevsahipliği #euro2032 #euro2016 #futbol #bilgimakasi",
+        "at": "2026-12-10T17:03:08+03:00"
+      }
+    },
     "publish_at": "2026-12-10T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-10T14:00:00+00:00",
       "instagram": "2026-12-10T14:00:00+00:00",
       "tiktok": "2026-12-10T14:00:00+00:00"
     },
-    "decided": "2026-11-26T22:14:57+03:00"
+    "decided": "2026-11-26T22:14:57+03:00",
+    "published": "2026-12-10T17:03:08+03:00"
   },
   {
     "tag": "short-20261126-233635",
