@@ -3529,5 +3529,18 @@
     "telegram_message_id": 700,
     "aciklama_message_id": 701,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261211-073504",
+    "title": "Kar yağınca neden sessiz olur? Cevap karın içindeki havada",
+    "topic": "Kar yağınca şehrin neden sessizleştiği: Yeni yağmış karın büyük kısmı hava olan gözenekli bir örtü olması ve sesi sünger gibi emmesi; kar sertleşip buzlanınca bu kez sesi yansıtması (gündem: Ankara'da kar yüzünden okullar 11 Aralık'ta tatil)",
+    "category": "bilim",
+    "template": "kart",
+    "structure": "neden",
+    "created": "2026-12-11T07:35:04",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 702,
+    "aciklama_message_id": 703,
+    "platforms": {}
   }
 ]
