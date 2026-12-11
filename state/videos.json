@@ -2844,17 +2844,38 @@
     "template": "kart",
     "structure": "neden",
     "created": "2026-11-24T23:55:16",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 576,
     "aciklama_message_id": 577,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "h9NtjflQhIY",
+        "url": "https://youtube.com/shorts/h9NtjflQhIY",
+        "at": "2026-12-11T17:01:34+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18343205308274338",
+        "url": "https://www.instagram.com/reel/Dgz5Lsyttfl/",
+        "at": "2026-12-11T17:01:34+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7718046191649556486",
+        "draft": true,
+        "caption": "Fenerbahçe renkleri nereden geliyor? Lacivert bir tesadüftü\n\nFenerbahçe renkleri nereden geliyor: ilk forma papatyadan esinlenen sarı-beyazdı, lacivert ise bir dükkân tesadüfüyle geldi. Sence sarı-beyaz yakışır mıydı?\n\n📷 Özgür Arda BAYRAM (CC BY-SA 4.0), Steffen Bauer (www.saatpilot.de) (CC BY 4.0)\n\n#fenerbahçerenklerineredengeliyor #fenerbahçe #sarılacivert #futbol #bilgimakasi",
+        "at": "2026-12-11T17:01:34+03:00"
+      }
+    },
     "publish_at": "2026-12-11T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-11T14:00:00+00:00",
       "instagram": "2026-12-11T14:00:00+00:00",
       "tiktok": "2026-12-11T14:00:00+00:00"
     },
-    "decided": "2026-11-26T22:15:06+03:00"
+    "decided": "2026-11-26T22:15:06+03:00",
+    "published": "2026-12-11T17:01:34+03:00"
   },
   {
     "tag": "short-20261125-162913",
