@@ -3563,5 +3563,18 @@
     "telegram_message_id": 702,
     "aciklama_message_id": 703,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261211-224503",
+    "title": "Masumiyet Müzesi Bileti: Kitaptaki Bilet Bugün Hâlâ Geçerli",
+    "topic": "Masumiyet Müzesi romanının sonundaki basılı bilet: Orhan Pamuk'un romanı ve Çukurcuma'daki müzeyi birlikte tasarlaması, müzede sergilenen 4.213 sigara izmariti, 2014 Avrupa Yılın Müzesi ödülü ve kitaptaki biletin gişede damgalatılınca bugün de ücretsiz giriş sağlaması (gündem: Google 2026 Türkiye'de en çok aranan ikinci dizi Masumiyet Müzesi)",
+    "category": "dil ve kültür",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-11T22:45:03",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 705,
+    "aciklama_message_id": 706,
+    "platforms": {}
   }
 ]
