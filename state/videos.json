@@ -3638,5 +3638,18 @@
       "tiktok": "2027-01-07T14:00:00+00:00"
     },
     "decided": "2026-12-12T11:40:44+03:00"
+  },
+  {
+    "tag": "short-20261212-212325",
+    "title": "Yerli Malı Haftası kökeni: Okul mandalinası 1929 Buhranı'ndan",
+    "topic": "Yerli Malı Haftası'nın kökeni: 1929 Buhranı, Aralık 1929'da Atatürk'ün himayesinde ve Kâzım Özalp başkanlığında kurulan Milli İktisat ve Tasarruf Cemiyeti, 'Vatandaş, yerli malı kullan' sloganı ve bugünkü resmî ad 'Tutum, Yatırım ve Türk Malları Haftası'",
+    "category": "tarih",
+    "template": "kart",
+    "structure": "neden",
+    "created": "2026-12-12T21:23:25",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 714,
+    "aciklama_message_id": 715,
+    "platforms": {}
   }
 ]
