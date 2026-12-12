@@ -3466,17 +3466,38 @@
     "template": "dosya",
     "structure": "efsane",
     "created": "2026-12-08T17:28:31",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 681,
     "aciklama_message_id": 682,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "xJc9xeLnVr8",
+        "url": "https://youtube.com/shorts/xJc9xeLnVr8",
+        "at": "2026-12-12T11:31:17+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18385045591211427",
+        "url": "https://www.instagram.com/reel/Dg14NcAyeOk/",
+        "at": "2026-12-12T11:31:17+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7718332109668206613",
+        "draft": true,
+        "caption": "Midas'ın mezarı: İçeride Midas yatmıyor olabilir\n\nMidas'ın mezarı sanılan Polatlı'daki tümülüste, ağaç halkalarına göre büyük olasılıkla babası Gordias yatıyor. Sence içeride kim yatıyor?\n\n📷 Archaeologist1950 (CC BY-SA 4.0), Dennis G. Jarvis (CC BY-SA 2.0)\n\n#midasınmezarı #gordion #rafadantayfa #EfsaneMiGerçekMi #bilgimakasi",
+        "at": "2026-12-12T11:31:17+03:00"
+      }
+    },
     "publish_at": "2026-12-12T08:30:00+00:00",
     "schedule": {
       "youtube": "2026-12-12T08:30:00+00:00",
       "instagram": "2026-12-12T08:30:00+00:00",
       "tiktok": "2026-12-12T08:30:00+00:00"
     },
-    "decided": "2026-12-08T21:18:16+03:00"
+    "decided": "2026-12-08T21:18:16+03:00",
+    "published": "2026-12-12T11:31:17+03:00"
   },
   {
     "tag": "short-20261209-011443",
