@@ -3576,5 +3576,18 @@
     "telegram_message_id": 705,
     "aciklama_message_id": 706,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261212-073046",
+    "title": "Trabzonspor bordo mavi renklerini iki ezeli rakip seçti",
+    "topic": "Trabzonspor'un bordo-mavi renklerinin hikâyesi: 1967'de İdmanocağı ile İdmangücü (Karadenizgücü ve Martıspor'la birlikte) birleşirken eski renkler kullanılmadı; Ulvi Yenal'ın isteğiyle İdmanocağı koyu bordoyu, İdmangücü açık maviyi seçti (gündem: 13 Aralık Fenerbahçe–Trabzonspor maçı)",
+    "category": "spor",
+    "template": "retro",
+    "structure": "hikaye",
+    "created": "2026-12-12T07:30:46",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 707,
+    "aciklama_message_id": 708,
+    "platforms": {}
   }
 ]
