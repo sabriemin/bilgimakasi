@@ -3664,5 +3664,18 @@
     "telegram_message_id": 716,
     "aciklama_message_id": 717,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261213-204147",
+    "title": "Türkiye Dünya Kupası'nda ev sahibine hiç yenilmedi: 3 maçta 3",
+    "topic": "Türkiye Dünya Kupası'nda ev sahibi ülkelerle üç kez karşılaştı ve üçünü de kazandı: 2002'de son 16'da Japonya'yı Ümit Davala'nın golüyle 1-0, üçüncülük maçında Güney Kore'yi 3-2 (Hakan Şükür'ün 11. saniyedeki golüyle), 2026'da ABD'yi Kaan Ayhan'ın 90+8'deki golüyle yine 3-2 yendi",
+    "category": "spor",
+    "template": "retro",
+    "structure": "hikaye",
+    "created": "2026-12-13T20:41:47",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 718,
+    "aciklama_message_id": 719,
+    "platforms": {}
   }
 ]
