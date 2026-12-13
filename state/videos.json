@@ -3651,5 +3651,18 @@
     "telegram_message_id": 714,
     "aciklama_message_id": 715,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261213-055955",
+    "title": "Türkiye'de en çok izlenen filmler: İlk 10'da tek Hollywood yok",
+    "topic": "'2 Aile Arasında'nın rekor açılışı vesilesiyle: Türkiye'de tüm zamanların en çok izlenen 10 filminin hepsinin yerli olması; zirvede 7,4 milyonla Recep İvedik 5, hemen arkasında 68 bin farkla Recep İvedik 4, en çok izlenen yabancı film Titanik 3 milyonda; ilk 'Aile Arasında' 5,29 milyonla onuncu; 2 Aile Arasında 769 bin seyirciyle son 7 yılın en büyük yerli açılışını yaptı",
+    "category": "sanat ve müzik",
+    "template": "kart",
+    "structure": "sayac",
+    "created": "2026-12-13T05:59:55",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 716,
+    "aciklama_message_id": 717,
+    "platforms": {}
   }
 ]
