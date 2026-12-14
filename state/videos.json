@@ -3005,17 +3005,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-11-26T23:36:35",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 597,
     "aciklama_message_id": 598,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "fSKiGl42k00",
+        "url": "https://youtube.com/shorts/fSKiGl42k00",
+        "at": "2026-12-14T17:02:05+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18122349098517574",
+        "url": "https://www.instagram.com/reel/Dg7nkrUxu_t/",
+        "at": "2026-12-14T17:02:05+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7719159433057863701",
+        "draft": true,
+        "caption": "Trabzonspor Liverpool 1976: geleceğin Avrupa şampiyonunu yenen gece\n\nTrabzonspor Liverpool 1976 maçında Cemil Usta'nın penaltısı, o sezon Avrupa şampiyonu olacak İngiliz devini Trabzon'da yıktı. Sence bugün böyle bir sürpriz mümkün mü?\n\n📷 oytun serdar (CC BY-SA 3.0), Rodhullandemu (CC BY-SA 4.0), Sanjiva Persad (CC BY 2.0)\n\n#trabzonsporliverpool1976 #trabzonspor #liverpool #futbol #bilgimakasi",
+        "at": "2026-12-14T17:02:05+03:00"
+      }
+    },
     "publish_at": "2026-12-14T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-14T14:00:00+00:00",
       "instagram": "2026-12-14T14:00:00+00:00",
       "tiktok": "2026-12-14T14:00:00+00:00"
     },
-    "decided": "2026-11-27T02:37:08+03:00"
+    "decided": "2026-11-27T02:37:08+03:00",
+    "published": "2026-12-14T17:02:05+03:00"
   },
   {
     "tag": "short-20261127-155318",
