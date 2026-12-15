@@ -3548,17 +3548,38 @@
     "template": "dosya",
     "structure": "efsane",
     "created": "2026-12-09T19:42:40",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 691,
     "aciklama_message_id": 692,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "IFkE7a0avdk",
+        "url": "https://youtube.com/shorts/IFkE7a0avdk",
+        "at": "2026-12-15T12:30:56+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18125255705067431",
+        "url": "https://www.instagram.com/reel/Dg9tbDGiV2I/",
+        "at": "2026-12-15T12:30:56+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7719459305195522055",
+        "draft": true,
+        "caption": "Barkod 869 Yerli mi? Market Rafındaki Büyük Yanılgı\n\nBarkod 869 ile başlıyorsa ürün yerli mi? GS1'e göre bu haneler üretim yerini değil, firmanın kaydolduğu kuruluşu gösteriyor; sen markette barkoda bakar mıydın?\n\n📷 Buonasera (CC BY-SA 3.0), RatulAsian (CC BY-SA 4.0)\n\n#barkod869yerlimi #barkod #gs1 #EfsaneMiGerçekMi #bilgimakasi",
+        "at": "2026-12-15T12:30:56+03:00"
+      }
+    },
     "publish_at": "2026-12-15T09:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-15T09:00:00+00:00",
       "instagram": "2026-12-15T09:00:00+00:00",
       "tiktok": "2026-12-15T09:00:00+00:00"
     },
-    "decided": "2026-12-09T23:42:34+03:00"
+    "decided": "2026-12-09T23:42:34+03:00",
+    "published": "2026-12-15T12:30:56+03:00"
   },
   {
     "tag": "short-20261210-053255",
