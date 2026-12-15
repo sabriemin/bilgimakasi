@@ -3046,17 +3046,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-11-27T15:53:18",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 601,
     "aciklama_message_id": 602,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "Y7PUkeCguj0",
+        "url": "https://youtube.com/shorts/Y7PUkeCguj0",
+        "at": "2026-12-15T17:01:48+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17999497868843373",
+        "url": "https://www.instagram.com/reel/Dg-MXV3iUyL/",
+        "at": "2026-12-15T17:01:48+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7719530511953594388",
+        "draft": true,
+        "caption": "Beşiktaş Galatasaray derbisi: 11 gollük maç ve en farklı skorlar\n\nBeşiktaş Galatasaray derbisinde bir maçta tam 11 gol atıldı; işte rekabetin en uç skorları. Sence pazartesi Tüpraş Stadı'nda kaç gol atılır?\n\n📷 Валерий Дед (CC BY 3.0)\n\n#beşiktaşgalatasarayderbisi #beşiktaş #galatasaray #futbol #bilgimakasi",
+        "at": "2026-12-15T17:01:48+03:00"
+      }
+    },
     "publish_at": "2026-12-15T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-15T14:00:00+00:00",
       "instagram": "2026-12-15T14:00:00+00:00",
       "tiktok": "2026-12-15T14:00:00+00:00"
     },
-    "decided": "2026-11-28T02:18:30+03:00"
+    "decided": "2026-11-28T02:18:30+03:00",
+    "published": "2026-12-15T17:01:48+03:00"
   },
   {
     "tag": "short-20261127-231707",
@@ -3066,17 +3087,38 @@
     "template": "kolaj",
     "structure": "hikaye",
     "created": "2026-11-27T23:17:07",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 603,
     "aciklama_message_id": 604,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "LLfXLpr5vTg",
+        "url": "https://youtube.com/shorts/LLfXLpr5vTg",
+        "at": "2026-12-15T17:03:28+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18118039771845975",
+        "url": "https://www.instagram.com/reel/Dg-MjwYyoxY/",
+        "at": "2026-12-15T17:03:28+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7719530936857315380",
+        "draft": true,
+        "caption": "Agatha Christie Kayboluşu: Sır Pera Palas'ın 411'inde mi? (1. Bölüm)\n\nAgatha Christie kayboluşu 100. yılında: polisiye kraliçesi 1926'da 11 gün kayboldu, bir medyum sırrı Pera Palas'a bağladı. Sence o 11 günde ne oldu?\n\n📷 Keith Edkins (CC BY-SA 2.0), Cataloged by Masum Yıldız for SALT Resea (CC BY-SA 4.0)\n\n#agathachristiekayboluşu #agathachristie #perapalas #polisiye #bilgimakasi",
+        "at": "2026-12-15T17:03:28+03:00"
+      }
+    },
     "publish_at": "2026-12-15T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-15T14:00:00+00:00",
       "instagram": "2026-12-15T14:00:00+00:00",
       "tiktok": "2026-12-15T14:00:00+00:00"
     },
-    "decided": "2026-11-28T02:18:27+03:00"
+    "decided": "2026-11-28T02:18:27+03:00",
+    "published": "2026-12-15T17:03:28+03:00"
   },
   {
     "tag": "short-20261128-144843",
