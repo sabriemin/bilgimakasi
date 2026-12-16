@@ -3128,17 +3128,38 @@
     "template": "kolaj",
     "structure": "hikaye",
     "created": "2026-11-28T14:48:43",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 610,
     "aciklama_message_id": 611,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "AfSHFJO9OB0",
+        "url": "https://youtube.com/shorts/AfSHFJO9OB0",
+        "at": "2026-12-16T17:01:56+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17886991803627987",
+        "url": "https://www.instagram.com/reel/DhAxKqstTZY/",
+        "at": "2026-12-16T17:01:56+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7719901612491147316",
+        "draft": true,
+        "caption": "Agatha Christie Pera Palas: 411'deki Anahtar Neyi Açıyordu? (2. Bölüm)\n\nAgatha Christie Pera Palas gizeminde, bir medyumun tarif ettiği yerde 411 numaralı odadan bir anahtar çıktı. Sence bu anahtar neyi açıyordu?\n\n📷 Cataloged by Masum Yıldız for SALT Resea (CC BY-SA 4.0), DIMSFIKAS at Greek Wikipedia (CC BY-SA 3.0)\n\n#agathachristieperapalas #agathachristie #perapalas #tarih #bilgimakasi",
+        "at": "2026-12-16T17:01:56+03:00"
+      }
+    },
     "publish_at": "2026-12-16T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-16T14:00:00+00:00",
       "instagram": "2026-12-16T14:00:00+00:00",
       "tiktok": "2026-12-16T14:00:00+00:00"
     },
-    "decided": "2026-11-29T01:51:02+03:00"
+    "decided": "2026-11-29T01:51:02+03:00",
+    "published": "2026-12-16T17:01:56+03:00"
   },
   {
     "tag": "short-20261128-221047",
@@ -3148,17 +3169,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-11-28T22:10:47",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 612,
     "aciklama_message_id": 613,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "-uPd079A-RY",
+        "url": "https://youtube.com/shorts/-uPd079A-RY",
+        "at": "2026-12-16T17:03:56+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18199137157400918",
+        "url": "https://www.instagram.com/reel/DhAxbnNhDky/",
+        "at": "2026-12-16T17:03:56+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7719902160636381190",
+        "draft": true,
+        "caption": "EURO 2008 Türkiye: Üç Maç Üst Üste Son Dakika Mucizesi\n\nEURO 2008'de Türkiye; İsviçre, Çekya ve Hırvatistan maçlarını üst üste son dakikalarda çevirdi. Sence bu üç geri dönüşten en büyük mucize hangisiydi?\n\n📷 Arne List (talk) (CC BY-SA 3.0)\n\n#euro2008türkiye #millitakım #ardaturan #futbol #bilgimakasi",
+        "at": "2026-12-16T17:03:56+03:00"
+      }
+    },
     "publish_at": "2026-12-16T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-16T14:00:00+00:00",
       "instagram": "2026-12-16T14:00:00+00:00",
       "tiktok": "2026-12-16T14:00:00+00:00"
     },
-    "decided": "2026-11-29T01:50:58+03:00"
+    "decided": "2026-11-29T01:50:58+03:00",
+    "published": "2026-12-16T17:03:56+03:00"
   },
   {
     "tag": "short-20261129-144821",
