@@ -3251,17 +3251,38 @@
     "template": "gazete",
     "structure": "hikaye",
     "created": "2026-11-29T22:10:30",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 618,
     "aciklama_message_id": 619,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "6o_6NE8l8hs",
+        "url": "https://youtube.com/shorts/6o_6NE8l8hs",
+        "at": "2026-12-17T17:01:18+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18170324326496365",
+        "url": "https://www.instagram.com/reel/DhDV8tZtNBL/",
+        "at": "2026-12-17T17:01:18+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7720272606095558657",
+        "draft": true,
+        "caption": "Ülker ne demek? Subaru ile aynı yıldız kümesinin adı\n\nÜlker ne demek derseniz cevap Subaru logosundaki altı yıldızda: iki marka aynı yıldız kümesinin adını taşıyor. Sence başka hangi marka adını gökyüzünden aldı?\n\n📷 Emran Kassim (CC BY 2.0)\n\n#ülkernedemek #ülker #subaru #pleiades #bilgimakasi",
+        "at": "2026-12-17T17:01:18+03:00"
+      }
+    },
     "publish_at": "2026-12-17T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-17T14:00:00+00:00",
       "instagram": "2026-12-17T14:00:00+00:00",
       "tiktok": "2026-12-17T14:00:00+00:00"
     },
-    "decided": "2026-11-30T01:11:00+03:00"
+    "decided": "2026-11-30T01:11:00+03:00",
+    "published": "2026-12-17T17:01:18+03:00"
   },
   {
     "tag": "short-20261130-174121",
