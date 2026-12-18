@@ -3353,17 +3353,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-12-02T00:44:21",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 630,
     "aciklama_message_id": 631,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "IwHoO9MDYg0",
+        "url": "https://youtube.com/shorts/IwHoO9MDYg0",
+        "at": "2026-12-18T17:01:35+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17923939947495281",
+        "url": "https://www.instagram.com/reel/DhF6xqYKhgb/",
+        "at": "2026-12-18T17:01:35+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7720643777811204116",
+        "draft": true,
+        "caption": "Spotify adı nereden geliyor? Yanlış duyulan bir kelimeden\n\nSpotify adı nereden geliyor: Daniel Ek'in ortağından yanlış duyduğu bir kelimeden. Sen bu hikâyeyi biliyor muydun?\n\n📷 BIT0865 (CC BY-SA 4.0), Bengt Nyman from Vaxholm, Sweden (CC BY 2.0), Shixart1985 (CC BY 2.0)\n\n#spotifyadınneredengeliyor #spotify #danielek #spotifywrapped #bilgimakasi",
+        "at": "2026-12-18T17:01:35+03:00"
+      }
+    },
     "publish_at": "2026-12-18T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-18T14:00:00+00:00",
       "instagram": "2026-12-18T14:00:00+00:00",
       "tiktok": "2026-12-18T14:00:00+00:00"
     },
-    "decided": "2026-12-02T03:49:31+03:00"
+    "decided": "2026-12-02T03:49:31+03:00",
+    "published": "2026-12-18T17:01:35+03:00"
   },
   {
     "tag": "short-20261202-125751",
