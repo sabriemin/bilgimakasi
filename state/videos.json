@@ -3394,17 +3394,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-12-02T12:57:50",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 633,
     "aciklama_message_id": 634,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "bJls19eMFlE",
+        "url": "https://youtube.com/shorts/bJls19eMFlE",
+        "at": "2026-12-21T17:02:21+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18071324288626804",
+        "url": "https://www.instagram.com/reel/DhNpOVVByVr/",
+        "at": "2026-12-21T17:02:21+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7721757168709470226",
+        "draft": true,
+        "caption": "Türkiye 1954 Dünya Kupası biletini gözü bağlı bir çocuğa borçlu\n\nTürkiye 1954 Dünya Kupası biletini, İspanya'yla 2-2 biten maçtan sonra gözü bağlı bir çocuğun çektiği kurayla aldı. Sence bir maç kurayla bitirilmeli mi?\n\n📷 Biblioteca de la Facultad de Empresa y G (CC BY-SA 2.0)\n\n#türkiye1954dünyakupası #dünyakupası #millitakım #futboltarihi #bilgimakasi",
+        "at": "2026-12-21T17:02:21+03:00"
+      }
+    },
     "publish_at": "2026-12-21T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-21T14:00:00+00:00",
       "instagram": "2026-12-21T14:00:00+00:00",
       "tiktok": "2026-12-21T14:00:00+00:00"
     },
-    "decided": "2026-12-02T17:02:16+03:00"
+    "decided": "2026-12-02T17:02:16+03:00",
+    "published": "2026-12-21T17:02:21+03:00"
   },
   {
     "tag": "short-20261203-055637",
