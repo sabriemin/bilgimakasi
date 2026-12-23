@@ -3476,17 +3476,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-12-03T17:10:24",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 641,
     "aciklama_message_id": 642,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "lrdsLp6HYEo",
+        "url": "https://youtube.com/shorts/lrdsLp6HYEo",
+        "at": "2026-12-23T17:01:23+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18073608830795587",
+        "url": "https://www.instagram.com/reel/DhSyuSQz8a0/",
+        "at": "2026-12-23T17:01:23+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7722499154082826241",
+        "draft": true,
+        "caption": "Aziz Sancar Nobel madalyası Anıtkabir'de, ikisi ise asitte saklandı\n\nAziz Sancar Nobel madalyasını Anıtkabir'e bağışladı; iki Nobel madalyası ise Nazilerden kral suyunda eritilerek saklandı. Sen madalyanı nereye saklardın?\n\n📷 Osama Shukir Muhammed Amin FRCP(Glasg) (CC BY-SA 4.0), Holger Motzkau (CC BY-SA 3.0), Diego Delso (CC BY-SA 4.0)\n\n#azizsancarnobelmadalyası #nobelödülü #georgedehevesy #anıtkabir #bilgimakasi",
+        "at": "2026-12-23T17:01:23+03:00"
+      }
+    },
     "publish_at": "2026-12-23T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-23T14:00:00+00:00",
       "instagram": "2026-12-23T14:00:00+00:00",
       "tiktok": "2026-12-23T14:00:00+00:00"
     },
-    "decided": "2026-12-04T23:26:28+03:00"
+    "decided": "2026-12-04T23:26:28+03:00",
+    "published": "2026-12-23T17:01:23+03:00"
   },
   {
     "tag": "short-20261204-063935",
