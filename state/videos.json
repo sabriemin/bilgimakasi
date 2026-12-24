@@ -3955,5 +3955,18 @@
     "telegram_message_id": 733,
     "aciklama_message_id": 734,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261224-203045",
+    "title": "Türkiye'nin ilk yerli uçağı: Pilotu neden ceza aldı?",
+    "topic": "Vecihi Hürkuş'un savaştan kalan bir motorla yaptığı Vecihi K-VI'yı 28 Ocak 1925'te İzmir'de izinsiz uçurması ve ödül yerine ceza alması",
+    "category": "tarih",
+    "template": "kart",
+    "structure": "neden",
+    "created": "2026-12-24T20:30:45",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 736,
+    "aciklama_message_id": 737,
+    "platforms": {}
   }
 ]
