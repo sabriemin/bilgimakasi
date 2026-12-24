@@ -37,7 +37,8 @@
   "yt:UgwA3vyeMA0vdtxT8Q14AaABAg",
   "yt:UgziMGSotNsJNpCk0dV4AaABAg",
   "yt:UgwfVwfyemiAVktunTd4AaABAg",
-  "ig:18245959594316182"
+  "ig:18245959594316182",
+  "yt:UgxLcp22-jZSLDDaG0x4AaABAg"
  ],
  "pending": {
   "3": {
@@ -219,6 +220,18 @@
    "reply": "Kupayı Berlin'de yaşamak bambaşka bir deneyim olmalı! Bu arada 2032'de İtalya'yla ortak ev sahipliği var, o turnuvayı nerede izlemeyi düşünüyorsun? ⚽",
    "message_id": 699,
    "created": "2026-12-10T18:05:04"
+  },
+  "39": {
+   "id": "yt:UgxLcp22-jZSLDDaG0x4AaABAg",
+   "platform": "youtube",
+   "parent": "UgxLcp22-jZSLDDaG0x4AaABAg",
+   "tag": "short-20261129-221030",
+   "video": "Ülker ne demek? Subaru ile aynı yıldız kümesinin adı",
+   "author": "@kundakcibasi",
+   "text": "aura cok severimde koreolari gercekten cok kotu",
+   "reply": "Koreografi zevk meselesi tabii 😄 Bizim videonun yıldızları ise Ülker'de: çıplak gözle çoğu kişi 6-7 tanesini seçebiliyor. Sen hiç gökyüzünde aradın mı?",
+   "message_id": 732,
+   "created": "2026-12-24T07:05:01"
   }
  }
 }
