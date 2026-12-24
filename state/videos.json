@@ -3921,5 +3921,18 @@
     "telegram_message_id": 720,
     "aciklama_message_id": 721,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261224-130754",
+    "title": "Susuz Yaz filmi: Sansüre takıldı, Berlin'de Altın Ayı kazandı",
+    "topic": "Susuz Yaz'ın asıl hikâyesi: Metin Erksan'ın 1963'te çektiği filmin 'ülkeyi kötü gösteriyor' gerekçesiyle sansüre takılması, yapımcı Ulvi Doğan'ın filmi gizlice Almanya'ya götürmesi ve Hülya Koçyiğit'in ilk filmi olan yapımın 1964'te Berlin'de Altın Ayı kazanması (gündem: Susuz Yaz dizisi 22 Aralık 2026 Salı reytinglerinde üç kategoride birinci oldu)",
+    "category": "sanat ve müzik",
+    "template": "retro",
+    "structure": "hikaye",
+    "created": "2026-12-24T13:07:54",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 733,
+    "aciklama_message_id": 734,
+    "platforms": {}
   }
 ]
