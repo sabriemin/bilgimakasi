@@ -38,7 +38,8 @@
   "yt:UgziMGSotNsJNpCk0dV4AaABAg",
   "yt:UgwfVwfyemiAVktunTd4AaABAg",
   "ig:18245959594316182",
-  "yt:UgxLcp22-jZSLDDaG0x4AaABAg"
+  "yt:UgxLcp22-jZSLDDaG0x4AaABAg",
+  "ig:17945000979404870"
  ],
  "pending": {
   "3": {
@@ -232,6 +233,18 @@
    "reply": "Koreografi zevk meselesi tabii 😄 Bizim videonun yıldızları ise Ülker'de: çıplak gözle çoğu kişi 6-7 tanesini seçebiliyor. Sen hiç gökyüzünde aradın mı?",
    "message_id": 732,
    "created": "2026-12-24T07:05:01"
+  },
+  "40": {
+   "id": "ig:17945000979404870",
+   "platform": "instagram",
+   "parent": "17945000979404870",
+   "tag": "short-20261204-063935",
+   "video": "Chobani ne demek? Fenerbahçe'nin stadındaki Türkçe kelime",
+   "author": "ozt_emre",
+   "text": "Yoo ,Kobani'den geliyor isim",
+   "reply": "Ses olarak çok benziyor ama isim \"çoban\" kelimesinden geliyor; markanın kendi açıklaması da bu yönde. Kurucusu Hamdi Ulukaya'nın ailesi de Erzincan'da hayvancılıkla uğraşıyormuş 🐑",
+   "message_id": 738,
+   "created": "2026-12-25T07:04:32"
   }
  }
 }
