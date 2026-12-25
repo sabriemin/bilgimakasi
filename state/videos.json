@@ -4002,5 +4002,18 @@
     "telegram_message_id": 739,
     "aciklama_message_id": 740,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261225-202640",
+    "title": "Souness bayrağı neden dikti? Sebep tribündeki bir adamdı",
+    "topic": "Graeme Souness'ın 24 Nisan 1996'da Kadıköy'de Türkiye Kupası finalinden sonra Galatasaray bayrağını orta sahaya dikmesinin nedeni",
+    "category": "spor",
+    "template": "kart",
+    "structure": "neden",
+    "created": "2026-12-25T20:26:40",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 742,
+    "aciklama_message_id": 743,
+    "platforms": {}
   }
 ]
