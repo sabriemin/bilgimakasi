@@ -3578,17 +3578,38 @@
     "template": "gazete",
     "structure": "hikaye",
     "created": "2026-12-05T15:01:41",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 655,
     "aciklama_message_id": 656,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "R1PiYWvn2rM",
+        "url": "https://youtube.com/shorts/R1PiYWvn2rM",
+        "at": "2026-12-25T17:01:22+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17918133699567411",
+        "url": "https://www.instagram.com/reel/DhX8T-PuR8V/",
+        "at": "2026-12-25T17:01:22+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7723241319192283188",
+        "draft": true,
+        "caption": "Plastik pipet yasağı ve bükülen pipeti icat ettiren küçük kız\n\nPlastik pipet yasağı Resmî Gazete'de yayımlandı; bükülen pipetin hikâyesi ise küçük bir kızla başlıyor. Sen pipetsiz içebilir misin?\n\n📷 Horia Varlan from Bucharest, Romania (CC BY 2.0)\n\n#plastikpipetyasağı #bükülebilirpipet #resmigazete #icatlar #bilgimakasi",
+        "at": "2026-12-25T17:01:22+03:00"
+      }
+    },
     "publish_at": "2026-12-25T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-25T14:00:00+00:00",
       "instagram": "2026-12-25T14:00:00+00:00",
       "tiktok": "2026-12-25T14:00:00+00:00"
     },
-    "decided": "2026-12-06T00:56:50+03:00"
+    "decided": "2026-12-06T00:56:50+03:00",
+    "published": "2026-12-25T17:01:22+03:00"
   },
   {
     "tag": "short-20261205-221639",
