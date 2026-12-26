@@ -4015,5 +4015,17 @@
     "telegram_message_id": 742,
     "aciklama_message_id": 743,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261226-120922",
+    "title": "Miladi takvime geçiş: Türkiye 1341'de uyudu, 1926'da uyandı",
+    "topic": "Türkiye'nin bir gecede 1341'den 1926'ya geçmesi: 26 Aralık 1925'te kabul edilen 698 sayılı takvim kanunu ve 697 sayılı saat kanunu",
+    "category": "tarih",
+    "template": "kolaj",
+    "structure": "hikaye",
+    "created": "2026-12-26T12:09:22",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 744,
+    "platforms": {}
   }
 ]
