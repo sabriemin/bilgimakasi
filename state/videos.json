@@ -4027,5 +4027,18 @@
     "status": "onay_bekliyor",
     "telegram_message_id": 744,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261226-191936",
+    "title": "Voldemort'un gerçek adı Türkçede neden bir harf fazla?",
+    "topic": "Voldemort'un gerçek adının Türkçede 'Tom Marvoldo Riddle' olması: 'Adım Lord Voldemort' anagramı tutsun diye Marvolo'ya bir 'd' eklenmesi, aynı oyun için Fransızcada göbek adının Elvis, Dancada ise adının Romeo olması",
+    "category": "dil ve kültür",
+    "template": "kart",
+    "structure": "neden",
+    "created": "2026-12-26T19:19:36",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 745,
+    "aciklama_message_id": 746,
+    "platforms": {}
   }
 ]
