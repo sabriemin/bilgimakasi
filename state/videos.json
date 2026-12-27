@@ -4040,5 +4040,18 @@
     "telegram_message_id": 745,
     "aciklama_message_id": 746,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261227-124648",
+    "title": "İstiklal Marşı'nın ilk bestesi bambaşkaydı: 1930'da değişti",
+    "topic": "İstiklal Marşı'nın 1924-1930 arasında resmen Ali Rıfat Çağatay'ın bestesiyle söylenmesi, 1930'da Osman Zeki Üngör'ün bestesine geçilmesi ve Mehmet Âkif'in şiiri millete ait sayarak Safahat'a almaması",
+    "category": "tarih",
+    "template": "kolaj",
+    "structure": "hikaye",
+    "created": "2026-12-27T12:46:48",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 747,
+    "aciklama_message_id": 748,
+    "platforms": {}
   }
 ]
