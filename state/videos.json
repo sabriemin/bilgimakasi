@@ -3558,17 +3558,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-12-04T22:26:17",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 652,
     "aciklama_message_id": 653,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "SKgJptBRuvs",
+        "url": "https://youtube.com/shorts/SKgJptBRuvs",
+        "at": "2026-12-28T17:01:18+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18114966946934781",
+        "url": "https://www.instagram.com/reel/DhfqsXSpCeK/",
+        "at": "2026-12-28T17:01:18+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7724354553055758337",
+        "draft": true,
+        "caption": "Kar neden beyaz görünüyor? Aslında şeffaf, kutup ayısı da öyle\n\nKar neden beyaz görünüyor, oysa her tanesi şeffaf bir buz kristali; kutup ayısının tüyleri de öyle. Sence gözümüzü başka hangi beyaz kandırıyor?\n\n📷 AWeith (CC BY-SA 4.0)\n\n#karnedenbeyaz #kartanesi #kutupayısı #bilim #bilgimakasi",
+        "at": "2026-12-28T17:01:18+03:00"
+      }
+    },
     "publish_at": "2026-12-28T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-28T14:00:00+00:00",
       "instagram": "2026-12-28T14:00:00+00:00",
       "tiktok": "2026-12-28T14:00:00+00:00"
     },
-    "decided": "2026-12-06T00:59:20+03:00"
+    "decided": "2026-12-06T00:59:20+03:00",
+    "published": "2026-12-28T17:01:18+03:00"
   },
   {
     "tag": "short-20261205-150141",
