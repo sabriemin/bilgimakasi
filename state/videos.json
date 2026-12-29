@@ -3292,17 +3292,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-11-30T17:41:21",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 623,
     "aciklama_message_id": 624,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "Ya-1wj3BLBE",
+        "url": "https://youtube.com/shorts/Ya-1wj3BLBE",
+        "at": "2026-12-29T17:01:30+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18354652864254166",
+        "url": "https://www.instagram.com/reel/DhiPhIyRvem/",
+        "at": "2026-12-29T17:01:30+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7724725708111267861",
+        "draft": true,
+        "caption": "AEK ne demek? Galatasaray'ın rakibinin adında İstanbul saklı\n\nAEK ne demek? Galatasaray'ın 8 Aralık'taki rakibinin adı İstanbul'dan, stadı Ayasofya'dan, semti Alaşehir'den geliyor. Sence bu maçı kim kazanır?\n\n📷 Demian vi (CC BY-SA 4.0), Arild Vågen (CC BY-SA 3.0), simonjenkins' photos (Αρχικό) Wolfymoza  (CC BY-SA 2.0)\n\n#aeknedemek #galatasaray #aek #şampiyonlarligi #bilgimakasi",
+        "at": "2026-12-29T17:01:30+03:00"
+      }
+    },
     "publish_at": "2026-12-29T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-29T14:00:00+00:00",
       "instagram": "2026-12-29T14:00:00+00:00",
       "tiktok": "2026-12-29T14:00:00+00:00"
     },
-    "decided": "2026-12-06T00:59:58+03:00"
+    "decided": "2026-12-06T00:59:58+03:00",
+    "published": "2026-12-29T17:01:30+03:00"
   },
   {
     "tag": "short-20261201-052735",
