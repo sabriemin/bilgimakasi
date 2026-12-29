@@ -4100,5 +4100,18 @@
     "telegram_message_id": 752,
     "aciklama_message_id": 753,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261229-000831",
+    "title": "Süper Kupa finali neden ilk üç yıl Almanya'da oynandı?",
+    "topic": "Süper Kupa'nın ilk üç finalinin Türkiye'de değil Almanya'da oynanması: 2006 Frankfurt, 2007 Köln, 2008 Duisburg",
+    "category": "spor",
+    "template": "kart",
+    "structure": "neden",
+    "created": "2026-12-29T00:08:31",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 754,
+    "aciklama_message_id": 755,
+    "platforms": {}
   }
 ]
