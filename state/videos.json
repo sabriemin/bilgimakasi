@@ -4181,5 +4181,18 @@
     "telegram_message_id": 759,
     "aciklama_message_id": 760,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261230-210735",
+    "title": "Fenerbahçe 100. yıl şampiyonluğunu neden İzmir'de ilan etti?",
+    "topic": "Fenerbahçe'nin 100. yıl şampiyonluğunu Kadıköy'de değil İzmir'de ilan etmesi: kupa yarı finalindeki olayların cezası, 13 Mayıs 2007'deki 2-2'lik Trabzonspor maçı ve Beşiktaş'ın aynı gün Bursaspor'a 3-0 yenilmesi",
+    "category": "spor",
+    "template": "kart",
+    "structure": "neden",
+    "created": "2026-12-30T21:07:35",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 762,
+    "aciklama_message_id": 763,
+    "platforms": {}
   }
 ]
