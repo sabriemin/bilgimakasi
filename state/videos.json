@@ -3661,17 +3661,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-12-05T22:16:39",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 664,
     "aciklama_message_id": 665,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "SzRtgYQ1Slg",
+        "url": "https://youtube.com/shorts/SzRtgYQ1Slg",
+        "at": "2026-12-30T17:01:17+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18130500853914409",
+        "url": "https://www.instagram.com/reel/Dhk0SB7vRMO/",
+        "at": "2026-12-30T17:01:17+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7725096731112933396",
+        "draft": true,
+        "caption": "Hamilton İstanbul Park'ta buz gibi asfaltta nasıl şampiyon oldu?\n\nHamilton İstanbul Park'ta 7. şampiyonluğunu yeni dökülmüş kaygan asfaltta, aynı ara lastiklerle 50 tur dönerek kazandı. Sence 2027'de İstanbul'da kim kazanır?\n\n📷 Artes Max from Spain (CC BY-SA 2.0), Hullian111 (CC BY-SA 4.0), Rick Dikeman (CC BY-SA 3.0), Homonihilis (CC BY 3.0)\n\n#hamiltonistanbulpark #formula1 #istanbulpark #lewishamilton #bilgimakasi",
+        "at": "2026-12-30T17:01:17+03:00"
+      }
+    },
     "publish_at": "2026-12-30T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-30T14:00:00+00:00",
       "instagram": "2026-12-30T14:00:00+00:00",
       "tiktok": "2026-12-30T14:00:00+00:00"
     },
-    "decided": "2026-12-06T01:17:09+03:00"
+    "decided": "2026-12-06T01:17:09+03:00",
+    "published": "2026-12-30T17:01:17+03:00"
   },
   {
     "tag": "short-20261206-150325",
