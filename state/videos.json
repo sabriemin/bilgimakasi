@@ -4237,5 +4237,18 @@
     "telegram_message_id": 762,
     "aciklama_message_id": 763,
     "platforms": {}
+  },
+  {
+    "tag": "short-20261231-212824",
+    "title": "Bursaspor 2010 Şampiyonluğu: Kadıköy'ü Yanıltan Anons",
+    "topic": "Fenerbahçe'nin yanlış anonsla kutlanan 'şampiyonluğu': 16 Mayıs 2010'da Kadıköy'deki 1-1'lik Trabzonspor maçının sonunda yapılan yanlış 'Bursa maçı 2-2' anonsuyla bazı taraftarların sahaya inip kutlamaya başlaması, oysa Bursaspor'un Beşiktaş'ı 2-1 yenip tarihindeki ilk şampiyonluğunu kazanması",
+    "category": "spor",
+    "template": "retro",
+    "structure": "hikaye",
+    "created": "2026-12-31T21:28:23",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 767,
+    "aciklama_message_id": 768,
+    "platforms": {}
   }
 ]
