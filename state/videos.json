@@ -3702,16 +3702,38 @@
     "template": "kolaj",
     "structure": "hikaye",
     "created": "2026-12-06T15:03:25",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 667,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "Zz1vDPPRxng",
+        "url": "https://youtube.com/shorts/Zz1vDPPRxng",
+        "at": "2026-12-31T17:01:47+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "17928565575221437",
+        "url": "https://www.instagram.com/reel/DhnZFJ0KP0U/",
+        "at": "2026-12-31T17:01:47+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7725467888064382982",
+        "draft": true,
+        "caption": "İstanbul Boğazı dondu mu? 1954'te karşıya yürüyerek geçildi\n\nİstanbul Boğazı dondu mu sorusunun cevabı 1954'te: Tuna'dan gelen buzlar Boğaz'ı kapladı, vapurlar durdu, insanlar karşıya yürüdü. Sence bir gün yine olur mu?\n\n📷 Emreoguz15 (CC BY-SA 3.0), Mostafameraji (CC BY-SA 4.0), konwiki (CC BY-SA 3.0), Betul photodiaries (CC BY-SA 4.0)\n\n#istanbulboğazıdondumu #istanbul #tarih #boğaziçi #bilgimakasi",
+        "at": "2026-12-31T17:01:47+03:00"
+      }
+    },
     "publish_at": "2026-12-31T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-31T14:00:00+00:00",
       "instagram": "2026-12-31T14:00:00+00:00",
       "tiktok": "2026-12-31T14:00:00+00:00"
     },
-    "decided": "2026-12-07T01:25:21+03:00"
+    "decided": "2026-12-07T01:25:21+03:00",
+    "published": "2026-12-31T17:01:47+03:00",
+    "aciklama_message_id": 764
   },
   {
     "tag": "short-20261206-221739",
@@ -3721,17 +3743,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-12-06T22:17:39",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 668,
     "aciklama_message_id": 669,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "Rx-bZj_uFLc",
+        "url": "https://youtube.com/shorts/Rx-bZj_uFLc",
+        "at": "2026-12-31T17:03:31+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18008027175045308",
+        "url": "https://www.instagram.com/reel/DhnZRxdCWCI/",
+        "at": "2026-12-31T17:03:31+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7725468298646489089",
+        "draft": true,
+        "caption": "San Marino Türkiye maçı: Tarihindeki ilk puanını bizden aldı\n\nSan Marino Türkiye maçı 1993'te 0-0 bitti; dünyanın en zayıf takımı tarihindeki ilk puanını bizden aldı. EURO 2028 elemelerinde tarih tekrarlanır mı?\n\n📷 Biello di Biella (CC BY-SA 3.0), Terragio67 (CC BY-SA 4.0), Terragio67 (CC BY-SA 4.0)\n\n#sanmarinotürkiyemaçı #sanmarino #millitakım #euro2028 #bilgimakasi",
+        "at": "2026-12-31T17:03:31+03:00"
+      }
+    },
     "publish_at": "2026-12-31T14:00:00+00:00",
     "schedule": {
       "youtube": "2026-12-31T14:00:00+00:00",
       "instagram": "2026-12-31T14:00:00+00:00",
       "tiktok": "2026-12-31T14:00:00+00:00"
     },
-    "decided": "2026-12-07T01:25:16+03:00"
+    "decided": "2026-12-07T01:25:16+03:00",
+    "published": "2026-12-31T17:03:31+03:00"
   },
   {
     "tag": "short-20261207-175710",
