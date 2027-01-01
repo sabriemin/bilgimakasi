@@ -4305,5 +4305,18 @@
     "telegram_message_id": 771,
     "aciklama_message_id": 772,
     "platforms": {}
+  },
+  {
+    "tag": "short-20270101-214021",
+    "title": "Çalıkuşu romanı aslında tiyatro oyunuydu ve artık telifsiz",
+    "topic": "Çalıkuşu bugünden itibaren kamu malı: Reşat Nuri Güntekin'in Feride'yi önce 'İstanbul Kızı' adlı dört perdelik bir oyun olarak yazması, oyun Darülbedayi'de sahnelenemeyince romana çevirmesi, romanın Vakit'te tefrika edilip 1922'de kitaplaşması ve telif süresinin 1 Ocak 2027'de dolması",
+    "category": "dil ve kültür",
+    "template": "gazete",
+    "structure": "hikaye",
+    "created": "2027-01-01T21:40:21",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 773,
+    "aciklama_message_id": 774,
+    "platforms": {}
   }
 ]
