@@ -3784,17 +3784,38 @@
     "template": "retro",
     "structure": "hikaye",
     "created": "2026-12-07T17:57:10",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 673,
     "aciklama_message_id": 674,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "SDntR_DXGVk",
+        "url": "https://youtube.com/shorts/SDntR_DXGVk",
+        "at": "2027-01-01T17:01:30+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18666391813049120",
+        "url": "https://www.instagram.com/reel/Dhp937AhzU0/",
+        "at": "2027-01-01T17:01:30+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7725838946903443476",
+        "draft": true,
+        "caption": "Bayer Leverkusen nasıl kuruldu? Beşiktaş'ın rakibini bir mektup kurdu\n\nBayer Leverkusen nasıl kuruldu? Beşiktaş'ın Avrupa Ligi rakibi, aspirin şirketinin çalışanlarının yazdığı 170 imzalı bir mektupla doğdu. Sence perşembe akşamı Beşiktaş deplasmandan ne çıkarır?\n\n📷 Arne Müseler (CC BY-SA 3.0 de)\n\n#bayerleverkusennasılkuruldu #beşiktaş #leverkusen #avrupaligi #bilgimakasi",
+        "at": "2027-01-01T17:01:30+03:00"
+      }
+    },
     "publish_at": "2027-01-01T14:00:00+00:00",
     "schedule": {
       "youtube": "2027-01-01T14:00:00+00:00",
       "instagram": "2027-01-01T14:00:00+00:00",
       "tiktok": "2027-01-01T14:00:00+00:00"
     },
-    "decided": "2026-12-08T17:23:25+03:00"
+    "decided": "2026-12-08T17:23:25+03:00",
+    "published": "2027-01-01T17:01:30+03:00"
   },
   {
     "tag": "short-20261208-040415",
@@ -3804,17 +3825,38 @@
     "template": "kart",
     "structure": "sayac",
     "created": "2026-12-08T04:04:14",
-    "status": "zamanlandi",
+    "status": "yayinlandi",
     "telegram_message_id": 675,
     "aciklama_message_id": 676,
-    "platforms": {},
+    "platforms": {
+      "youtube": {
+        "status": "ok",
+        "id": "zOjiSbL9PHU",
+        "url": "https://youtube.com/shorts/zOjiSbL9PHU",
+        "at": "2027-01-01T17:02:44+03:00"
+      },
+      "instagram": {
+        "status": "ok",
+        "id": "18001135707062818",
+        "url": "https://www.instagram.com/reel/Dhp-DG5NxmC/",
+        "at": "2027-01-01T17:02:44+03:00"
+      },
+      "tiktok": {
+        "status": "ok",
+        "id": "v_inbox_file~v2.7725839228533409844",
+        "draft": true,
+        "caption": "LASK Fenerbahçe maçı öncesi: Avusturya 30 yıldır Fener'i yenemiyor\n\nLASK Fenerbahçe maçı öncesi şaşırtıcı bir seri: Avusturya takımları 30 yıldır Avrupa'da Fenerbahçe'yi yenemiyor. Sence seri Linz'de bozulur mu?\n\n📷 Matti Blume (CC BY-SA 4.0), Uoaei1 (CC BY-SA 4.0), Arne Müseler (CC BY-SA 3.0 de)\n\n#laskfenerbahçemaçı #fenerbahçe #şampiyonlarligi #futbol #bilgimakasi",
+        "at": "2027-01-01T17:02:44+03:00"
+      }
+    },
     "publish_at": "2027-01-01T14:00:00+00:00",
     "schedule": {
       "youtube": "2027-01-01T14:00:00+00:00",
       "instagram": "2027-01-01T14:00:00+00:00",
       "tiktok": "2027-01-01T14:00:00+00:00"
     },
-    "decided": "2026-12-08T17:23:24+03:00"
+    "decided": "2026-12-08T17:23:24+03:00",
+    "published": "2027-01-01T17:02:44+03:00"
   },
   {
     "tag": "short-20261208-172831",
