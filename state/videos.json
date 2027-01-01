@@ -4292,5 +4292,18 @@
     "telegram_message_id": 767,
     "aciklama_message_id": 768,
     "platforms": {}
+  },
+  {
+    "tag": "short-20270101-141002",
+    "title": "Barış Manço'nun gerçek adı neydi? Ağabeyinin adı Savaş'tı",
+    "topic": "Barış Manço'nun adının hikâyesi: savaş yıllarında doğan Savaş ve Barış kardeşler, nüfustaki 'Tosun Yusuf Mehmet Barış' adı ve 'Tosun Yusuf'un okul çağında kayıttan sildirilmesi",
+    "category": "az bilinen insan hikâyeleri",
+    "template": "kolaj",
+    "structure": "hikaye",
+    "created": "2027-01-01T14:10:02",
+    "status": "onay_bekliyor",
+    "telegram_message_id": 771,
+    "aciklama_message_id": 772,
+    "platforms": {}
   }
 ]
